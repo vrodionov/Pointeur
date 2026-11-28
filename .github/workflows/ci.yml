@@ -15,7 +15,7 @@ jobs:
         run: >
           dnf -y -q install git cargo rust rustfmt clippy gtk4-devel libadwaita-devel
           gettext make gjs desktop-file-utils appstream python3
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Format
         run: cargo fmt --all --check
       - name: Lint
