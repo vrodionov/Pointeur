@@ -1,13 +1,14 @@
+
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pointeur: an on-screen pointer for presentation remotes</title>
-  <meta name="description" content="Pointeur turns a Logitech Spotlight into a spotlight, magnifier, laser dot or highlight on GNOME, with a vibrating presentation timer.">
+  <title>Pointeur: an on-screen pointer for GNOME</title>
+  <meta name="description" content="An on-screen spotlight, magnifier, laser pointer and rectangular highlight for GNOME. Built for Logitech presentation remotes, but works with a mouse, too.">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <meta property="og:title" content="Pointeur">
-  <meta property="og:description" content="Spotlight, magnifier and laser for presentation remotes, on GNOME.">
+  <meta property="og:description" content="An on-screen pointer for GNOME. Built for Logitech presentation remotes. Works with a mouse, too.">
   <meta property="og:image" content="https://pointeur.sevenportals.net/screenshots/spotlight.png">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -15,12 +16,13 @@
   <header class="hero">
     <img class="icon" src="icon.svg" alt="" width="96" height="96">
     <h1>Pointeur</h1>
-    <p class="tagline">Spotlight, magnifier and laser for presentation remotes, on GNOME.</p>
+    <p class="tagline">An on-screen pointer for GNOME.</p>
+    <p>Built for Logitech presentation remotes. Works with a mouse, too.</p>
     <p class="actions">
       <a class="button primary" href="https://github.com/vrodionov/Pointeur/releases/latest">Download</a>
       <a class="button" href="https://github.com/vrodionov/Pointeur">Source on GitHub</a>
     </p>
-    <p class="meta">Free software, Apache 2.0 · Fedora, Ubuntu and Debian · GNOME 50 and 51</p>
+    <p class="meta">Free and open source (Apache 2.0) · Fedora, Ubuntu and Debian · GNOME 50 and 51</p>
   </header>
 
   <main>
@@ -31,11 +33,20 @@
 
     <section class="intro">
       <p>
-        Hold the top button of your remote, and the screen dims around a spotlight that
-        follows your hand. Let go, and it's gone. Double-click to switch to another way
-        of pointing. Your audience sees what you point at, in the room and on the call:
-        Pointeur is drawn by GNOME Shell itself, so it shows over full-screen slides, in
-        screen shares and in recordings.
+        Pointeur brings the pointing features of Logitech presentation remotes
+        to GNOME. Hold the top button to highlight something on your slide,
+        and double-click to switch between pointing modes.
+        You can choose which modes to use and customize each one.
+      </p>
+      <p>
+        You don't need a presentation remote to use Pointeur. Turn on any of
+        the pointing modes from the tray and use your mouse instead.
+        It's particularly handy when explaining a figure, a piece of code,
+        or a complicated slide over Zoom.
+      </p>
+      <p>
+        The pointer is drawn by GNOME Shell itself, so it is visible over
+        full-screen applications, in screen shares and in screen recordings.
       </p>
     </section>
 
@@ -45,40 +56,57 @@
         <figure>
           <img src="screenshots/spotlight.png" width="1600" height="900" loading="lazy"
                alt="Spotlight: a bright circle over a chart, the rest dimmed.">
-          <figcaption><strong>Spotlight</strong> A bright circle; the rest of the screen dims.</figcaption>
+          <figcaption><strong>Spotlight</strong> Highlight an area of the screen by dimming everything around it.</figcaption>
         </figure>
         <figure>
           <img src="screenshots/magnifier.png" width="1600" height="900" loading="lazy"
                alt="Magnifier: a round lens enlarging numbers in a table.">
-          <figcaption><strong>Magnifier</strong> A live, sharpened lens for small print.</figcaption>
+          <figcaption><strong>Magnifier</strong> Enlarge small text and details with a live, sharpened lens.</figcaption>
         </figure>
         <figure>
           <img src="screenshots/laser.png" width="1600" height="900" loading="lazy"
                alt="Laser: a small red dot with a glow on top of a bar.">
-          <figcaption><strong>Laser</strong> A red or green dot with a soft glow.</figcaption>
+          <figcaption><strong>Laser</strong> A familiar laser pointer, in red or green.</figcaption>
         </figure>
         <figure>
           <img src="screenshots/squarelight.png" width="1600" height="900" loading="lazy"
                alt="Squarelight: a bright rectangle around a table, the rest dimmed.">
-          <figcaption><strong>Squarelight</strong> A bright rectangle, or a region you draw and keep.</figcaption>
+          <figcaption><strong>Squarelight</strong> Point with a rectangle or draw a highlight around a region of your slide.</figcaption>
         </figure>
       </div>
     </section>
 
     <section class="features" aria-labelledby="more">
-      <h2 id="more">Made for giving talks</h2>
+      <h2 id="more">A few other things Pointeur does</h2>
       <ul>
-        <li><strong>Shows exactly while you hold the button</strong>, also when your hand
-          is still. Next and Back keep working as always.</li>
-        <li><strong>Direct pointer motion</strong>: the pointer follows the remote with no
-          acceleration lag, at the speed you set for each mode.</li>
-        <li><strong>A presentation timer that buzzes your remote</strong> at the times you
-          choose, signals the end, and counts overtime. Nobody else notices.</li>
-        <li><strong>Battery level</strong> in the tray, and a warning before it runs out.</li>
-        <li><strong>Works with a mouse too</strong>: switch the pointer on from the tray
-          for a video call, and keep clicking.</li>
-        <li><strong>Feels like part of GNOME</strong>: a native preferences app, in
-          English, French and Russian.</li>
+        <li>
+          <strong>Pointer motion.</strong> Use GNOME's standard pointer
+          behavior or let Pointeur read motion directly from the remote,
+          with an acceleration curve better suited to handheld pointing.
+          Pointer speed can be adjusted independently for each mode,
+          without changing your regular mouse settings.
+        </li>
+        <li>
+          <strong>Presentation timer.</strong> Set the length of your talk
+          and schedule your own reminders, with customizable vibration
+          patterns and desktop notifications. The timer can start
+          automatically when you begin presenting and keeps counting
+          if you run into overtime.
+        </li>
+        <li>
+          <strong>Mouse support.</strong> All four pointing modes work
+          without a remote. You can highlight things during a screen
+          share and still interact with the application underneath.
+        </li>
+        <li>
+          <strong>Battery monitoring.</strong> Check the remote's battery
+          level in the tray and get a notification when it's running low.
+        </li>
+        <li>
+          <strong>Native GNOME integration.</strong> Pointeur uses
+          GTK and libadwaita for its interface and GNOME Shell for
+          rendering its pointers. It is built for Wayland.
+        </li>
       </ul>
       <div class="prefs">
         <img src="screenshots/pointer.png" width="600" height="762" loading="lazy"
@@ -92,9 +120,17 @@
 
     <section class="install" aria-labelledby="install">
       <h2 id="install">Install</h2>
-      <p>You need GNOME (Wayland) and a <strong>Logitech Spotlight</strong>, over its USB
-        receiver or Bluetooth. Download the package for your system from the
-        <a href="https://github.com/vrodionov/Pointeur/releases/latest">latest release</a>, then:</p>
+      <p>
+        Pointeur runs on GNOME 50 and 51 under Wayland.
+        The original Logitech Spotlight is supported over both Bluetooth
+        and its USB receiver. A remote is optional if you only intend
+        to use the on-screen pointers with a mouse.
+      </p>
+      <p>
+        Download the package for your distribution from the
+        <a href="https://github.com/vrodionov/Pointeur/releases/latest">latest release</a>
+        and install it:
+      </p>
       <dl>
         <dt>Fedora 45</dt>
         <dd><code>sudo dnf install ./pointeur-*.fc45.x86_64.rpm</code></dd>
@@ -103,12 +139,54 @@
         <dt>Debian testing</dt>
         <dd><code>sudo apt install ./pointeur_*.debian_amd64.deb</code></dd>
       </dl>
-      <p><strong>Log out and back in once.</strong> Then hold the top button of the remote.
-        Pointeur appears in your apps as <em>Pointeur</em> for its preferences. On Fedora,
-        turn on the <em>AppIndicator</em> extension (installed with Pointeur) in the
-        Extensions app to see its tray icon.</p>
-      <p>Building from source is a <code>make</code> away; see the
-        <a href="https://github.com/vrodionov/Pointeur#readme">README</a>.</p>
+      <p>
+        <strong>Log out and back in once after installation.</strong>
+        Open Pointeur from the application launcher to configure it,
+        or simply press and hold the top button of your Spotlight.
+      </p>
+      <p>
+        On Fedora, enable the AppIndicator extension (installed with
+        Pointeur) in the Extensions app if you want a tray icon.
+      </p>
+      <p>
+        If you prefer to build from source, the instructions are in the
+        <a href="https://github.com/vrodionov/Pointeur#readme">README</a>.
+      </p>
+    </section>
+
+    <section class="contributing" aria-labelledby="contributing">
+      <h2 id="contributing">Contributing</h2>
+      <p>
+        Pointeur is a small open-source project. Bug reports, patches,
+        translations and help testing on other systems are all welcome.
+      </p>
+
+      <h3>Translations</h3>
+      <p>
+        Pointeur is currently available in English, French and Russian.
+        If you would like to see it in your own language, contributions
+        to the translations are very welcome. You don't need to be
+        a programmer to help.
+      </p>
+
+      <h3>Other presentation remotes</h3>
+      <p>
+        Pointeur was developed and tested with the original Logitech
+        Spotlight. I'd like to support more presentation remotes,
+        but that requires access to the hardware and some testing.
+      </p>
+      <p>
+        If you have another Logitech presenter and would like to help
+        get it working with Pointeur, please get in touch through GitHub.
+        And if anyone happens to have a spare Spotlight 2, I'd be
+        happy to put it to good use.
+      </p>
+
+      <p>
+        The source code, issue tracker and development documentation
+        are all on
+        <a href="https://github.com/vrodionov/Pointeur">GitHub</a>.
+      </p>
     </section>
   </main>
 
