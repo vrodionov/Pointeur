@@ -172,7 +172,7 @@ templates. Install fills in `@BINDIR@`, so a `/usr/local` install points at
 `/usr/local/bin`.
 
 **Packages** build offline, from two tarballs that `tools/dist.sh` makes from HEAD.
-Both are attached to every GitHub release.
+Both are attached to every GitHub release. The release names the .deb files with `.` in place of `~` (`pointeur_1.0.0-1.ubuntu26.04_amd64.deb`), because GitHub would anyway; the README uses those names.
 
 - `Pointeur-<v>.tar.gz` is a `git archive` of the tree, identical in layout to
   GitHub's tag archive.

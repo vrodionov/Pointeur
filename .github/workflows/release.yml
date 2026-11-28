@@ -35,6 +35,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           # Binary packages and tarballs; Debian source pieces stay in the artifacts.
+          # GitHub turns "~" in asset names into "."; rename first so the names the
+          # README gives are ours, not an upload side effect.
+          for f in assets/*~*_amd64.deb; do mv "$f" "${f//\~/.}"; done
           files=$(ls assets/*.rpm assets/*_amd64.deb assets/Pointeur-*.tar.* | grep -v dbgsym)
           gh release create "$GITHUB_REF_NAME" --title "Pointeur ${GITHUB_REF_NAME#v}" \
             --notes-file notes.md $files

@@ -40,8 +40,8 @@ install it:
 | System | Command |
 |---|---|
 | Fedora 45 | `sudo dnf install ./pointeur-1.0.0-1.fc45.x86_64.rpm` |
-| Ubuntu 26.04 LTS | `sudo apt install ./pointeur_1.0.0-1~ubuntu26.04_amd64.deb` |
-| Debian testing | `sudo apt install ./pointeur_1.0.0-1~debian_amd64.deb` |
+| Ubuntu 26.04 LTS | `sudo apt install ./pointeur_1.0.0-1.ubuntu26.04_amd64.deb` |
+| Debian testing | `sudo apt install ./pointeur_1.0.0-1.debian_amd64.deb` |
 
 **Then log out and back in once.** GNOME loads Pointeur's Shell extension at login,
 and Pointeur turns it on by itself the first time.
