@@ -1,0 +1,3 @@
+# rpmlint: findings reviewed and accepted. SPDX-License-Identifier: Apache-2.0
+# Fedora's own words for the remote's product name.
+addFilter("spelling-error .* (Pointeur|pointeurd|Logitech|Projecteur|udev)")

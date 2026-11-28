@@ -1,0 +1,933 @@
+# French translations for pointeur package
+# Traductions françaises du paquet pointeur.
+# Copyright (C) 2026 THE pointeur'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the pointeur package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: pointeur 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/vrodionov/Pointeur/issues\n"
+"POT-Creation-Date: 2026-11-27 16:14-0500\n"
+"PO-Revision-Date: 2026-11-27 15:53-0500\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: crates/pointeur-prefs/src/daemon.rs:54
+msgid "Pointeur isn't running."
+msgstr "Pointeur n’est pas lancé."
+
+#: crates/pointeur-prefs/src/daemon.rs:77
+#: crates/pointeur-prefs/src/window.rs:111
+msgid "Presenter"
+msgstr "Télécommande"
+
+#: crates/pointeur-prefs/src/daemon.rs:81
+msgid "Connecting…"
+msgstr "Connexion…"
+
+#: crates/pointeur-prefs/src/daemon.rs:87
+msgid "Battery"
+msgstr "Batterie"
+
+#: crates/pointeur-prefs/src/daemon.rs:91
+msgid "Test on Screen"
+msgstr "Tester à l’écran"
+
+#: crates/pointeur-prefs/src/daemon.rs:92
+msgid "Press Esc to turn it off"
+msgstr "Échap pour l’éteindre"
+
+#: crates/pointeur-prefs/src/daemon.rs:99
+msgid "Details"
+msgstr "Détails"
+
+#: crates/pointeur-prefs/src/daemon.rs:164
+msgid "Waiting for Pointeur…"
+msgstr "En attente de Pointeur…"
+
+#: crates/pointeur-prefs/src/daemon.rs:210
+#, rust-format
+msgid "Can't reach Pointeur: {error}"
+msgstr "Impossible de joindre Pointeur : {error}"
+
+#: crates/pointeur-prefs/src/daemon.rs:241
+msgid "Pointeur Isn't Running"
+msgstr "Pointeur n’est pas lancé"
+
+#: crates/pointeur-prefs/src/daemon.rs:243
+msgid "Close and reopen this window to start it again"
+msgstr "Fermez et rouvrez cette fenêtre pour le relancer"
+
+#: crates/pointeur-prefs/src/daemon.rs:264
+msgid "No Presenter Connected"
+msgstr "Aucune télécommande connectée"
+
+#: crates/pointeur-prefs/src/daemon.rs:266
+msgid "Plug in the receiver or connect over Bluetooth"
+msgstr "Branchez le récepteur ou connectez-vous en Bluetooth"
+
+#: crates/pointeur-prefs/src/daemon.rs:272
+#, rust-format
+msgid "Connected via {connection}"
+msgstr "Connectée via {connection}"
+
+#: crates/pointeur-prefs/src/daemon.rs:275
+msgid "Connected"
+msgstr "Connectée"
+
+#: crates/pointeur-prefs/src/daemon.rs:333
+msgid "USB receiver"
+msgstr "récepteur USB"
+
+#: crates/pointeur-prefs/src/daemon.rs:334
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+#: crates/pointeur-prefs/src/daemon.rs:335
+msgid "charging"
+msgstr "en charge"
+
+#: crates/pointeur-prefs/src/daemon.rs:336
+msgid "almost full"
+msgstr "presque pleine"
+
+#: crates/pointeur-prefs/src/daemon.rs:337
+msgid "full"
+msgstr "pleine"
+
+#: crates/pointeur-prefs/src/daemon.rs:338
+msgid "error"
+msgstr "erreur"
+
+#: crates/pointeur-prefs/src/daemon.rs:343
+#, rust-format
+msgid "{level} %"
+msgstr "{level} %"
+
+#: crates/pointeur-prefs/src/daemon.rs:346
+#, rust-format
+msgid "{level} % · {status}"
+msgstr "{level} % · {status}"
+
+#: crates/pointeur-prefs/src/main.rs:69
+msgid ""
+"<p>The first release, for GNOME with the Logitech Spotlight.</p><ul><li>Four "
+"pointing modes, switched with a double-click of the top button: Spotlight, "
+"Magnifier, Laser and Squarelight</li><li>The pointer shows exactly while the "
+"top button is held</li><li>Squarelight regions drawn with the presenter or "
+"the mouse</li><li>A presentation timer with vibration reminders, an end "
+"signal and overtime</li><li>Shown over full-screen slideshows, in screen "
+"shares and recordings</li></ul>"
+msgstr ""
+"<p>La première version, pour GNOME avec la Logitech Spotlight.</"
+"p><ul><li>Quatre modes de pointage, qui s’enchaînent d’un double-clic sur le "
+"bouton du haut : spot, loupe, laser et cadre</li><li>Le pointeur s’affiche "
+"exactement tant que le bouton du haut est maintenu</li><li>Des zones de "
+"cadre tracées avec la télécommande ou la souris</li><li>Un minuteur de "
+"présentation avec rappels par vibration, signal de fin et dépassement</"
+"li><li>Visible par-dessus les diaporamas en plein écran, dans les partages "
+"d’écran et les enregistrements</li></ul>"
+
+#: crates/pointeur-prefs/src/main.rs:88
+msgid ""
+"A pointer for presentation remotes on GNOME: spotlight, magnifier, laser and "
+"squarelight, with a presentation timer."
+msgstr ""
+"Un pointeur pour télécommandes de présentation sous GNOME : spot, loupe, "
+"laser et cadre, avec un minuteur de présentation."
+
+#: crates/pointeur-prefs/src/main.rs:95
+msgid ""
+"Projecteur, by Jahn Fuchs and contributors, for the inspiration and its "
+"reverse engineering of presentation remotes"
+msgstr ""
+"Projecteur, de Jahn Fuchs et ses contributeurs, pour l’inspiration et la "
+"rétro-ingénierie des télécommandes de présentation"
+
+#: crates/pointeur-prefs/src/main.rs:97
+msgid "Solaar, for documenting Logitech's HID++ protocol"
+msgstr "Solaar, pour la documentation du protocole HID++ de Logitech"
+
+#: crates/pointeur-prefs/src/main.rs:99
+msgid "Thanks To"
+msgstr "Remerciements"
+
+#: crates/pointeur-prefs/src/main.rs:106
+msgid "Built With"
+msgstr "Conçu avec"
+
+#: crates/pointeur-prefs/src/main.rs:108
+msgid "GTK and libadwaita"
+msgstr "GTK et libadwaita"
+
+#: crates/pointeur-prefs/src/modes.rs:18 crates/pointeurd/src/modes.rs:15
+msgid "Magnifier"
+msgstr "Loupe"
+
+#: crates/pointeur-prefs/src/modes.rs:19 crates/pointeurd/src/modes.rs:16
+msgid "Laser"
+msgstr "Laser"
+
+#: crates/pointeur-prefs/src/modes.rs:20 crates/pointeurd/src/modes.rs:17
+msgid "Squarelight"
+msgstr "Cadre"
+
+#: crates/pointeur-prefs/src/modes.rs:21 crates/pointeurd/src/modes.rs:18
+msgid "Spotlight"
+msgstr "Spot"
+
+#: crates/pointeur-prefs/src/pointer.rs:28
+#: crates/pointeur-prefs/src/pointer.rs:35
+#: crates/pointeur-prefs/src/pointer.rs:363
+#: crates/pointeur-prefs/src/pointer.rs:441
+#: crates/pointeur-prefs/src/timer.rs:727
+msgid " %"
+msgstr " %"
+
+#: crates/pointeur-prefs/src/pointer.rs:59
+msgid "Use This Mode"
+msgstr "Utiliser ce mode"
+
+#: crates/pointeur-prefs/src/pointer.rs:61
+msgid ""
+"Double-click the presenter's top button to switch between the modes in use"
+msgstr ""
+"Un double-clic sur le bouton du haut de la télécommande passe d’un mode "
+"utilisé à l’autre"
+
+#: crates/pointeur-prefs/src/pointer.rs:178
+#, rust-format
+msgid "Current mode: {mode}"
+msgstr "Mode actuel : {mode}"
+
+#: crates/pointeur-prefs/src/pointer.rs:227
+#: crates/pointeur-prefs/src/pointer.rs:245
+#: crates/pointeur-prefs/src/pointer.rs:282
+#: crates/pointeur-prefs/src/pointer.rs:330
+msgid "Appearance"
+msgstr "Apparence"
+
+#: crates/pointeur-prefs/src/pointer.rs:233
+#: crates/pointeur-prefs/src/pointer.rs:251
+msgid "Size"
+msgstr "Taille"
+
+#: crates/pointeur-prefs/src/pointer.rs:234
+#: crates/pointeur-prefs/src/pointer.rs:252
+msgid "Percentage of screen height"
+msgstr "Pourcentage de la hauteur de l’écran"
+
+#: crates/pointeur-prefs/src/pointer.rs:264
+msgid "Magnification"
+msgstr "Grossissement"
+
+#: crates/pointeur-prefs/src/pointer.rs:268
+msgid "Sharpen"
+msgstr "Netteté"
+
+#: crates/pointeur-prefs/src/pointer.rs:269
+msgid "Sharpen text and edges"
+msgstr "Rendre le texte et les contours plus nets"
+
+#: crates/pointeur-prefs/src/pointer.rs:292
+#: crates/pointeur-prefs/src/pointer.rs:517
+msgid " px"
+msgstr " px"
+
+#: crates/pointeur-prefs/src/pointer.rs:294
+msgid "Dot Size"
+msgstr "Taille du point"
+
+#: crates/pointeur-prefs/src/pointer.rs:297
+msgid "Green"
+msgstr "Vert"
+
+#: crates/pointeur-prefs/src/pointer.rs:297
+msgid "Red"
+msgstr "Rouge"
+
+#: crates/pointeur-prefs/src/pointer.rs:299
+#: crates/pointeur-prefs/src/pointer.rs:502
+msgid "Color"
+msgstr "Couleur"
+
+#: crates/pointeur-prefs/src/pointer.rs:320
+msgid "Glow"
+msgstr "Halo"
+
+#: crates/pointeur-prefs/src/pointer.rs:321
+msgid "A soft halo, like a real laser dot"
+msgstr "Un halo doux, comme un vrai point laser"
+
+#: crates/pointeur-prefs/src/pointer.rs:333
+msgid "Drag to Select"
+msgstr "Glisser pour sélectionner"
+
+#: crates/pointeur-prefs/src/pointer.rs:333
+msgid "Fixed Size"
+msgstr "Taille fixe"
+
+#: crates/pointeur-prefs/src/pointer.rs:335
+msgid "Selection"
+msgstr "Sélection"
+
+#: crates/pointeur-prefs/src/pointer.rs:365
+#: crates/pointeur-prefs/src/pointer.rs:519
+msgid "Width"
+msgstr "Largeur"
+
+#: crates/pointeur-prefs/src/pointer.rs:366
+msgid "Percentage of screen width"
+msgstr "Pourcentage de la largeur de l’écran"
+
+#: crates/pointeur-prefs/src/pointer.rs:370
+msgid "Square (1:1)"
+msgstr "Carré (1:1)"
+
+#: crates/pointeur-prefs/src/pointer.rs:371
+msgid "Landscape (4:3)"
+msgstr "Paysage (4:3)"
+
+#: crates/pointeur-prefs/src/pointer.rs:372
+msgid "Wide (16:9)"
+msgstr "Large (16:9)"
+
+#: crates/pointeur-prefs/src/pointer.rs:373
+msgid "Strip (4:1)"
+msgstr "Bande (4:1)"
+
+#: crates/pointeur-prefs/src/pointer.rs:376
+msgid "Aspect Ratio"
+msgstr "Proportions"
+
+#: crates/pointeur-prefs/src/pointer.rs:377
+msgid "Strip suits one table row or one equation"
+msgstr "La bande convient à une ligne de tableau ou à une équation"
+
+#: crates/pointeur-prefs/src/pointer.rs:405
+msgid "Follows the pointer while you hold the button"
+msgstr "Suit le pointeur tant que vous maintenez le bouton"
+
+#: crates/pointeur-prefs/src/pointer.rs:407
+msgid "Stays until the next press, Next/Back or Esc"
+msgstr "Reste jusqu’au prochain appui, à Suivant/Précédent ou à Échap"
+
+#: crates/pointeur-prefs/src/pointer.rs:425
+msgid "Motion"
+msgstr "Mouvement"
+
+#: crates/pointeur-prefs/src/pointer.rs:443
+msgid "Pointer Speed"
+msgstr "Vitesse du pointeur"
+
+#: crates/pointeur-prefs/src/pointer.rs:444
+msgid "How fast the pointer follows the presenter"
+msgstr "La vitesse à laquelle le pointeur suit la télécommande"
+
+#: crates/pointeur-prefs/src/pointer.rs:456
+msgid "Same Pointer Speed in Every Mode"
+msgstr "Même vitesse dans tous les modes"
+
+#: crates/pointeur-prefs/src/pointer.rs:468
+msgid "Dimming"
+msgstr "Assombrissement"
+
+#: crates/pointeur-prefs/src/pointer.rs:469
+msgid "Darkens the surrounding area"
+msgstr "Assombrit la zone environnante"
+
+#: crates/pointeur-prefs/src/pointer.rs:474
+msgid "Dimming Color"
+msgstr "Couleur de l’assombrissement"
+
+#: crates/pointeur-prefs/src/pointer.rs:477
+msgid "Same Dimming in Every Mode"
+msgstr "Même assombrissement dans tous les modes"
+
+#: crates/pointeur-prefs/src/pointer.rs:494
+msgid "Border"
+msgstr "Bordure"
+
+#: crates/pointeur-prefs/src/presenter.rs:25
+#: crates/pointeur-prefs/src/window.rs:102
+msgid "Device Details"
+msgstr "Détails de l’appareil"
+
+#: crates/pointeur-prefs/src/presenter.rs:42
+msgid "Behavior"
+msgstr "Comportement"
+
+#: crates/pointeur-prefs/src/presenter.rs:45
+msgid "Hide Cursor While Pointing"
+msgstr "Masquer le curseur pendant le pointage"
+
+#: crates/pointeur-prefs/src/presenter.rs:47
+msgid ""
+"It stays visible when the pointer is switched on by hand. The laser always "
+"hides it."
+msgstr ""
+"Il reste visible quand le pointeur est activé à la main. Le laser le masque "
+"toujours."
+
+#: crates/pointeur-prefs/src/presenter.rs:53
+msgid "Direct Pointer Motion"
+msgstr "Mouvement direct du pointeur"
+
+#: crates/pointeur-prefs/src/presenter.rs:55
+msgid ""
+"Follows the presenter's motion directly, without acceleration. Best for the "
+"laser and Bluetooth."
+msgstr ""
+"Suit directement le mouvement de la télécommande, sans accélération. Idéal "
+"pour le laser et le Bluetooth."
+
+#: crates/pointeur-prefs/src/presenter.rs:75
+msgid "Pointing Modes"
+msgstr "Modes de pointage"
+
+#: crates/pointeur-prefs/src/presenter.rs:77
+msgid ""
+"Double-click the presenter's top button to switch between the modes that are "
+"on, in this order."
+msgstr ""
+"Un double-clic sur le bouton du haut de la télécommande passe d’un mode "
+"actif à l’autre, dans cet ordre."
+
+#: crates/pointeur-prefs/src/presenter.rs:136
+msgid "Move Up"
+msgstr "Monter"
+
+#: crates/pointeur-prefs/src/presenter.rs:137
+msgid "Move Down"
+msgstr "Descendre"
+
+#: crates/pointeur-prefs/src/stepper.rs:145
+#, rust-format
+msgid "Decrease {setting}"
+msgstr "Diminuer : {setting}"
+
+#: crates/pointeur-prefs/src/stepper.rs:149
+#, rust-format
+msgid "Increase {setting}"
+msgstr "Augmenter : {setting}"
+
+#: crates/pointeur-prefs/src/timer.rs:27
+msgid "1 pulse"
+msgstr "1 impulsion"
+
+#: crates/pointeur-prefs/src/timer.rs:28
+msgid "2 pulses"
+msgstr "2 impulsions"
+
+#: crates/pointeur-prefs/src/timer.rs:29
+msgid "3 pulses"
+msgstr "3 impulsions"
+
+#: crates/pointeur-prefs/src/timer.rs:30
+msgid "Long buzz"
+msgstr "Vibration longue"
+
+#: crates/pointeur-prefs/src/timer.rs:33
+msgid "Top Button or Next"
+msgstr "Bouton du haut ou Suivant"
+
+#: crates/pointeur-prefs/src/timer.rs:34
+msgid "Top Button"
+msgstr "Bouton du haut"
+
+#: crates/pointeur-prefs/src/timer.rs:35
+msgid "Next"
+msgstr "Suivant"
+
+#. Translators: a time in minutes, e.g. "20 min".
+#: crates/pointeur-prefs/src/timer.rs:104
+#, rust-format
+msgid "{minutes} min"
+msgstr "{minutes} min"
+
+#: crates/pointeur-prefs/src/timer.rs:163
+msgid "Pointeur isn't running"
+msgstr "Pointeur n’est pas lancé"
+
+#: crates/pointeur-prefs/src/timer.rs:164
+#: crates/pointeur-prefs/src/timer.rs:171
+msgid "Arm Timer"
+msgstr "Armer le minuteur"
+
+#: crates/pointeur-prefs/src/timer.rs:170
+msgid "Ready for presentation"
+msgstr "Prêt pour la présentation"
+
+#: crates/pointeur-prefs/src/timer.rs:177
+msgid "Armed: starts at your first press"
+msgstr "Armé : démarre à votre premier appui"
+
+#: crates/pointeur-prefs/src/timer.rs:178
+msgid "Cancel"
+msgstr "Annuler"
+
+#. Translators: time left, e.g. "7:26 left".
+#: crates/pointeur-prefs/src/timer.rs:186
+#, rust-format
+msgid "{time} left"
+msgstr "{time} restantes"
+
+#: crates/pointeur-prefs/src/timer.rs:189
+#: crates/pointeur-prefs/src/timer.rs:196
+msgid "Stop"
+msgstr "Arrêter"
+
+#: crates/pointeur-prefs/src/timer.rs:195
+msgid "Overtime"
+msgstr "Dépassement"
+
+#: crates/pointeur-prefs/src/timer.rs:218
+msgid "Closes this window. The timer starts at your first press."
+msgstr "Ferme cette fenêtre. Le minuteur démarre à votre premier appui."
+
+#: crates/pointeur-prefs/src/timer.rs:298
+msgid "Couldn't Change the Timer"
+msgstr "Impossible de modifier le minuteur"
+
+#: crates/pointeur-prefs/src/timer.rs:428
+msgid "Presentation"
+msgstr "Présentation"
+
+#: crates/pointeur-prefs/src/timer.rs:449
+msgid " min"
+msgstr " min"
+
+#: crates/pointeur-prefs/src/timer.rs:451
+msgid "Duration"
+msgstr "Durée"
+
+#: crates/pointeur-prefs/src/timer.rs:452
+msgid "After it, the timer counts overtime, silently"
+msgstr "Ensuite, le minuteur compte le dépassement, en silence"
+
+#: crates/pointeur-prefs/src/timer.rs:455
+msgid "End Signal"
+msgstr "Signal de fin"
+
+#: crates/pointeur-prefs/src/timer.rs:456
+msgid "Two long buzzes when the time is up"
+msgstr "Deux vibrations longues quand le temps est écoulé"
+
+#: crates/pointeur-prefs/src/timer.rs:478
+msgid "Add"
+msgstr "Ajouter"
+
+#: crates/pointeur-prefs/src/timer.rs:485
+msgid "Vibration Reminders"
+msgstr "Rappels par vibration"
+
+#: crates/pointeur-prefs/src/timer.rs:486
+msgid "Counted from your first press"
+msgstr "Comptés à partir de votre premier appui"
+
+#: crates/pointeur-prefs/src/timer.rs:490
+msgid "No reminders"
+msgstr "Aucun rappel"
+
+#: crates/pointeur-prefs/src/timer.rs:602
+msgid "Earlier"
+msgstr "Plus tôt"
+
+#: crates/pointeur-prefs/src/timer.rs:603
+msgid "Later"
+msgstr "Plus tard"
+
+#: crates/pointeur-prefs/src/timer.rs:610
+msgid "Remove"
+msgstr "Supprimer"
+
+#: crates/pointeur-prefs/src/timer.rs:686
+msgid "Try this vibration (wake the presenter first: press any button)"
+msgstr ""
+"Essayer cette vibration (réveillez d’abord la télécommande : appuyez sur "
+"n’importe quel bouton)"
+
+#: crates/pointeur-prefs/src/timer.rs:691
+msgid "Couldn't Vibrate"
+msgstr "Impossible de faire vibrer"
+
+#: crates/pointeur-prefs/src/timer.rs:716
+msgid "Options"
+msgstr "Options"
+
+#: crates/pointeur-prefs/src/timer.rs:729
+msgid "Vibration Strength"
+msgstr "Intensité de la vibration"
+
+#: crates/pointeur-prefs/src/timer.rs:730
+msgid "Strong vibrations can be heard in a quiet room"
+msgstr "Une vibration forte s’entend dans une salle silencieuse"
+
+#: crates/pointeur-prefs/src/timer.rs:739
+msgid "Start Timer On"
+msgstr "Démarrer le minuteur avec"
+
+#: crates/pointeur-prefs/src/timer.rs:768
+msgid "OK"
+msgstr "OK"
+
+#: crates/pointeur-prefs/src/window.rs:32
+msgid "_Reset to Defaults"
+msgstr "_Réinitialiser les paramètres"
+
+#: crates/pointeur-prefs/src/window.rs:33
+msgid "_About Pointeur"
+msgstr "À _propos de Pointeur"
+
+#: crates/pointeur-prefs/src/window.rs:39
+msgid "Main Menu"
+msgstr "Menu principal"
+
+#: crates/pointeur-prefs/src/window.rs:56
+msgid "Pointeur Isn't Installed Completely"
+msgstr "Pointeur n’est pas entièrement installé"
+
+#: crates/pointeur-prefs/src/window.rs:58
+#, rust-format
+msgid "The settings schema {schema} is missing. Reinstall Pointeur."
+msgstr "Le schéma de paramètres {schema} est absent. Réinstallez Pointeur."
+
+#: crates/pointeur-prefs/src/window.rs:89
+msgid "Pointer"
+msgstr "Pointeur"
+
+#: crates/pointeur-prefs/src/window.rs:94
+msgid "Timer"
+msgstr "Minuteur"
+
+#: crates/pointeurd/src/gnome.rs:146
+msgid "Pointeur can't show the pointer"
+msgstr "Pointeur ne peut pas afficher le pointeur"
+
+#: crates/pointeurd/src/gnome.rs:147
+msgid "GNOME extensions are turned off. Turn them on in the Extensions app."
+msgstr ""
+"Les extensions GNOME sont désactivées. Activez-les dans l’application "
+"Extensions."
+
+#: crates/pointeurd/src/gnome.rs:153
+msgid "Finish setting up Pointeur"
+msgstr "Terminez l’installation de Pointeur"
+
+#: crates/pointeurd/src/gnome.rs:154
+msgid "Log out and back in once to activate the pointer."
+msgstr ""
+"Déconnectez-vous puis reconnectez-vous une fois pour activer le pointeur."
+
+#: crates/pointeurd/src/gnome.rs:161
+msgid "Finish updating Pointeur"
+msgstr "Terminez la mise à jour de Pointeur"
+
+#: crates/pointeurd/src/gnome.rs:162
+msgid "Log out and back in once to finish the update."
+msgstr ""
+"Déconnectez-vous puis reconnectez-vous une fois pour terminer la mise à jour."
+
+#: crates/pointeurd/src/gnome.rs:175
+msgid "Pointeur's pointer is turned off"
+msgstr "Le pointeur de Pointeur est désactivé"
+
+#: crates/pointeurd/src/gnome.rs:177
+msgid ""
+"Its GNOME Shell extension is disabled. Turn on “Pointeur” in the Extensions "
+"app to see the pointer."
+msgstr ""
+"Son extension GNOME Shell est désactivée. Activez « Pointeur » dans "
+"l’application Extensions pour voir le pointeur."
+
+#: crates/pointeurd/src/gnome.rs:186
+msgid "Pointeur's pointer failed to load"
+msgstr "Le pointeur de Pointeur n’a pas pu se charger"
+
+#: crates/pointeurd/src/gnome.rs:188
+msgid "Its GNOME Shell extension reported an error."
+msgstr "Son extension GNOME Shell a signalé une erreur."
+
+#: crates/pointeurd/src/gnome.rs:191
+#, rust-format
+msgid "Its GNOME Shell extension reported: {error}"
+msgstr "Son extension GNOME Shell a signalé : {error}"
+
+#: crates/pointeurd/src/gnome.rs:198
+msgid "Pointeur needs an update"
+msgstr "Pointeur doit être mis à jour"
+
+#: crates/pointeurd/src/gnome.rs:200
+#, rust-format
+msgid "This version doesn't support GNOME Shell {version}."
+msgstr "Cette version ne prend pas en charge GNOME Shell {version}."
+
+#: crates/pointeurd/src/gnome.rs:372
+msgid "Pointeur couldn't turn on its pointer"
+msgstr "Pointeur n’a pas pu activer son pointeur"
+
+#: crates/pointeurd/src/gnome.rs:373
+msgid "Turn on “Pointeur” in the Extensions app."
+msgstr "Activez « Pointeur » dans l’application Extensions."
+
+#: crates/pointeurd/src/main.rs:250
+#, rust-format
+msgid "Pointeur can't read your {presenter}"
+msgstr "Pointeur ne peut pas lire votre {presenter}"
+
+#: crates/pointeurd/src/main.rs:254
+#, rust-format
+msgid ""
+"No permission to read {device}. Reinstall Pointeur (or install its udev "
+"rule, 70-pointeur.rules), then reconnect the presenter."
+msgstr ""
+"Pas d’autorisation de lire {device}. Réinstallez Pointeur (ou installez sa "
+"règle udev, 70-pointeur.rules), puis reconnectez la télécommande."
+
+#: crates/pointeurd/src/main.rs:335
+msgid "Presenter battery low"
+msgstr "Batterie de la télécommande faible"
+
+#: crates/pointeurd/src/main.rs:337
+#, rust-format
+msgid "{presenter} is at {level} %."
+msgstr "{presenter} est à {level} %."
+
+#: crates/pointeurd/src/timer.rs:229
+msgid "no reminders"
+msgstr "aucun rappel"
+
+#: crates/pointeurd/src/timer.rs:232
+#, rust-format
+msgid "{n} reminder"
+msgid_plural "{n} reminders"
+msgstr[0] "{n} rappel"
+msgstr[1] "{n} rappels"
+
+#. Translators: the timer's plan, e.g. "30 min, 3 reminders".
+#: crates/pointeurd/src/timer.rs:238
+#, rust-format
+msgid "{minutes} min, {reminders}"
+msgstr "{minutes} min, {reminders}"
+
+#: crates/pointeurd/src/timer.rs:259
+#, rust-format
+msgid "Overtime +{time}"
+msgstr "Dépassement +{time}"
+
+#. Translators: the running timer, e.g. "12:34 elapsed · 17:26 left".
+#: crates/pointeurd/src/timer.rs:268
+#, rust-format
+msgid "{elapsed} elapsed · {left} left"
+msgstr "{elapsed} écoulées · {left} restantes"
+
+#: crates/pointeurd/src/tray.rs:89
+msgid "No presenter connected"
+msgstr "Aucune télécommande connectée"
+
+#: crates/pointeurd/src/tray.rs:97
+#, rust-format
+msgid "{presenter} · {level} %"
+msgstr "{presenter} · {level} %"
+
+#: crates/pointeurd/src/tray.rs:205
+msgid "Select Region"
+msgstr "Sélectionner une zone"
+
+#: crates/pointeurd/src/tray.rs:208
+#, rust-format
+msgid "Show {mode} Now"
+msgstr "Afficher maintenant : {mode}"
+
+#: crates/pointeurd/src/tray.rs:235
+#, rust-format
+msgid "Arm Timer ({summary})"
+msgstr "Armer le minuteur ({summary})"
+
+#: crates/pointeurd/src/tray.rs:240
+msgid "Timer: starts at your first press"
+msgstr "Minuteur : démarre à votre premier appui"
+
+#: crates/pointeurd/src/tray.rs:241
+msgid "Cancel Timer"
+msgstr "Annuler le minuteur"
+
+#: crates/pointeurd/src/tray.rs:244 crates/pointeurd/src/tray.rs:253
+#, rust-format
+msgid "Timer: {status}"
+msgstr "Minuteur : {status}"
+
+#: crates/pointeurd/src/tray.rs:246
+msgid "Restart at Next Press"
+msgstr "Redémarrer au prochain appui"
+
+#: crates/pointeurd/src/tray.rs:250 crates/pointeurd/src/tray.rs:254
+msgid "Stop Timer"
+msgstr "Arrêter le minuteur"
+
+#: crates/pointeurd/src/tray.rs:263
+msgid "Preferences…"
+msgstr "Préférences…"
+
+#: crates/pointeurd/src/tray.rs:270
+msgid "Quit Pointeur"
+msgstr "Quitter Pointeur"
+
+#: data/net.sevenportals.Pointeur.Preferences.desktop:3
+msgid "Pointeur"
+msgstr "Pointeur"
+
+#: data/net.sevenportals.Pointeur.Preferences.desktop:4
+msgid "Presentation Pointer"
+msgstr "Pointeur de présentation"
+
+#: data/net.sevenportals.Pointeur.Preferences.desktop:5
+msgid "Set up the pointer and the timer for your presentation remote"
+msgstr ""
+"Réglez le pointeur et le minuteur de votre télécommande de présentation"
+
+#: data/net.sevenportals.Pointeur.Preferences.desktop:12
+msgid "presenter;presentation;spotlight;magnifier;laser;pointer;timer;remote;Logitech;"
+msgstr "télécommande;présentation;pointeur;spot;loupe;laser;minuteur;presenter;presentation;spotlight;pointer;Logitech;"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:11
+msgid "Spotlight, magnifier and laser for presentation remotes"
+msgstr "Spot, loupe et laser pour télécommandes de présentation"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:17
+msgid ""
+"Pointeur turns a presentation remote into an on-screen pointer for GNOME: "
+"hold the remote's top button, and the screen dims around a spotlight that "
+"follows your hand. A double-click of the top button switches between four "
+"ways of pointing."
+msgstr "Pointeur transforme une télécommande de présentation en pointeur à l’écran pour GNOME : maintenez le bouton du haut de la télécommande, et l’écran s’assombrit autour d’un spot qui suit votre main. Un double-clic sur le bouton du haut passe d’une façon de pointer à l’autre, parmi quatre."
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:23
+msgid "Spotlight: a bright circle, the rest of the screen dimmed"
+msgstr "Spot : un cercle lumineux, le reste de l’écran assombri"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:24
+msgid "Magnifier: a live, sharpened lens over your slides"
+msgstr "Loupe : une lentille en direct, plus nette, sur vos diapositives"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:25
+msgid "Laser: a red or green dot with a soft glow"
+msgstr "Laser : un point rouge ou vert avec un halo doux"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:26
+msgid ""
+"Squarelight: a bright rectangle, or a region you draw and keep highlighted"
+msgstr "Cadre : un rectangle lumineux, ou une zone que vous tracez et qui reste en évidence"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:28
+msgid ""
+"A presentation timer vibrates the remote at the times you choose, signals "
+"the end, and counts overtime. The pointer is drawn by GNOME Shell, so it "
+"also shows in screen shares and recordings."
+msgstr "Un minuteur de présentation fait vibrer la télécommande aux moments choisis, signale la fin et compte le dépassement. Le pointeur est dessiné par GNOME Shell ; il apparaît donc aussi dans les partages d’écran et les enregistrements."
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:33
+msgid "Supported: Logitech Spotlight, over its USB receiver or Bluetooth."
+msgstr "Pris en charge : Logitech Spotlight, par son récepteur USB ou en Bluetooth."
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:45
+msgid "The spotlight over a slide"
+msgstr "Le spot sur une diapositive"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:49
+msgid "Pointing modes and their looks"
+msgstr "Les modes de pointage et leur apparence"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:53
+msgid "The presentation timer"
+msgstr "Le minuteur de présentation"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:57
+msgid "The remote and its modes"
+msgstr "La télécommande et ses modes"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:67
+msgid "presenter"
+msgstr "présentateur"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:68
+msgid "presentation"
+msgstr "présentation"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:69
+msgid "spotlight"
+msgstr "spot"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:70
+msgid "laser pointer"
+msgstr "pointeur laser"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:71
+msgid "remote"
+msgstr "télécommande"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:96
+msgid "The first release, for GNOME 50 and 51 with the Logitech Spotlight."
+msgstr "La première version, pour GNOME 50 et 51 avec la Logitech Spotlight."
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:98
+msgid "Four pointing modes, switched with a double-click of the top button"
+msgstr "Quatre modes de pointage, qui s’enchaînent d’un double-clic sur le bouton du haut"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:99
+msgid "The pointer shows exactly while the top button is held"
+msgstr "Le pointeur s’affiche exactement tant que le bouton du haut est maintenu"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:100
+msgid "Direct pointer motion, with a speed per mode"
+msgstr "Mouvement direct du pointeur, avec une vitesse par mode"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:101
+msgid "Squarelight regions drawn with the remote or the mouse"
+msgstr "Des zones de cadre tracées avec la télécommande ou la souris"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:102
+msgid ""
+"A presentation timer with vibration reminders, an end signal and overtime"
+msgstr "Un minuteur de présentation avec rappels par vibration, signal de fin et dépassement"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:103
+msgid "English, Russian and French"
+msgstr "Anglais, russe et français"
+
+#. Translators: {key} is the key's name, e.g. Esc.
+#: extension/extension.js:142
+msgid "Press {key} to turn off the pointer"
+msgstr "Appuyez sur {key} pour éteindre le pointeur"
+
+#~ msgid ""
+#~ "Pointeur is its own program, written in Rust for GNOME. Some of its "
+#~ "knowledge of presenter hardware (device IDs, HID++ message formats and "
+#~ "the timing of the pointer) is derived from the reverse engineering in <a "
+#~ "href=\"https://github.com/jahnf/Projecteur\">Projecteur</a>, used under "
+#~ "the <a href=\"https://opensource.org/license/mit\">MIT License</a>; the "
+#~ "files concerned carry its notice. No code is taken from Solaar."
+#~ msgstr ""
+#~ "Pointeur est un programme à part entière, écrit en Rust pour GNOME. Une "
+#~ "partie de sa connaissance du matériel des télécommandes (identifiants "
+#~ "d’appareils, formats des messages HID++ et temporisation du pointeur) "
+#~ "provient de la rétro-ingénierie de <a href=\"https://github.com/jahnf/"
+#~ "Projecteur\">Projecteur</a>, utilisée sous <a href=\"https://"
+#~ "opensource.org/license/mit\">licence MIT</a> ; les fichiers concernés en "
+#~ "portent la mention. Aucun code n’est repris de Solaar."
+
+#~ msgid ""
+#~ "Pointeur moves the cursor while you point: no sluggish start, and a speed "
+#~ "per mode"
+#~ msgstr ""
+#~ "Pointeur déplace le curseur pendant que vous pointez : pas de démarrage "
+#~ "poussif, et une vitesse par mode"
+
+#~ msgid "The first press that starts the timer"
+#~ msgstr "Le premier appui qui démarre le minuteur"

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pointeur: an on-screen pointer for presentation remotes</title>
+  <meta name="description" content="Pointeur turns a Logitech Spotlight into a spotlight, magnifier, laser dot or highlight on GNOME, with a vibrating presentation timer.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Pointeur">
+  <meta property="og:description" content="Spotlight, magnifier and laser for presentation remotes, on GNOME.">
+  <meta property="og:image" content="https://pointeur.sevenportals.net/screenshots/spotlight.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <img class="icon" src="icon.svg" alt="" width="96" height="96">
+    <h1>Pointeur</h1>
+    <p class="tagline">Spotlight, magnifier and laser for presentation remotes, on GNOME.</p>
+    <p class="actions">
+      <a class="button primary" href="https://github.com/vrodionov/Pointeur/releases/latest">Download</a>
+      <a class="button" href="https://github.com/vrodionov/Pointeur">Source on GitHub</a>
+    </p>
+    <p class="meta">Free software, Apache 2.0 · Fedora, Ubuntu and Debian · GNOME 50 and 51</p>
+  </header>
+
+  <main>
+    <section class="shot">
+      <img src="screenshots/spotlight.png" width="1600" height="900"
+           alt="A slide with a bar chart; the screen is dimmed except for a bright circle around the tallest bar.">
+    </section>
+
+    <section class="intro">
+      <p>
+        Hold the top button of your remote, and the screen dims around a spotlight that
+        follows your hand. Let go, and it's gone. Double-click to switch to another way
+        of pointing. Your audience sees what you point at, in the room and on the call:
+        Pointeur is drawn by GNOME Shell itself, so it shows over full-screen slides, in
+        screen shares and in recordings.
+      </p>
+    </section>
+
+    <section class="modes" aria-labelledby="modes">
+      <h2 id="modes">Four ways to point</h2>
+      <div class="grid">
+        <figure>
+          <img src="screenshots/spotlight.png" width="1600" height="900" loading="lazy"
+               alt="Spotlight: a bright circle over a chart, the rest dimmed.">
+          <figcaption><strong>Spotlight</strong> A bright circle; the rest of the screen dims.</figcaption>
+        </figure>
+        <figure>
+          <img src="screenshots/magnifier.png" width="1600" height="900" loading="lazy"
+               alt="Magnifier: a round lens enlarging numbers in a table.">
+          <figcaption><strong>Magnifier</strong> A live, sharpened lens for small print.</figcaption>
+        </figure>
+        <figure>
+          <img src="screenshots/laser.png" width="1600" height="900" loading="lazy"
+               alt="Laser: a small red dot with a glow on top of a bar.">
+          <figcaption><strong>Laser</strong> A red or green dot with a soft glow.</figcaption>
+        </figure>
+        <figure>
+          <img src="screenshots/squarelight.png" width="1600" height="900" loading="lazy"
+               alt="Squarelight: a bright rectangle around a table, the rest dimmed.">
+          <figcaption><strong>Squarelight</strong> A bright rectangle, or a region you draw and keep.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="features" aria-labelledby="more">
+      <h2 id="more">Made for giving talks</h2>
+      <ul>
+        <li><strong>Shows exactly while you hold the button</strong>, also when your hand
+          is still. Next and Back keep working as always.</li>
+        <li><strong>Direct pointer motion</strong>: the pointer follows the remote with no
+          acceleration lag, at the speed you set for each mode.</li>
+        <li><strong>A presentation timer that buzzes your remote</strong> at the times you
+          choose, signals the end, and counts overtime. Nobody else notices.</li>
+        <li><strong>Battery level</strong> in the tray, and a warning before it runs out.</li>
+        <li><strong>Works with a mouse too</strong>: switch the pointer on from the tray
+          for a video call, and keep clicking.</li>
+        <li><strong>Feels like part of GNOME</strong>: a native preferences app, in
+          English, French and Russian.</li>
+      </ul>
+      <div class="prefs">
+        <img src="screenshots/pointer.png" width="600" height="762" loading="lazy"
+             alt="Preferences, Pointer tab: mode tabs, size, dimming, color, border and pointer speed.">
+        <img src="screenshots/timer.png" width="600" height="762" loading="lazy"
+             alt="Preferences, Timer tab: a running clock at 12:26 with 17:33 left, a timeline and vibration reminders.">
+        <img src="screenshots/presenter.png" width="600" height="762" loading="lazy"
+             alt="Preferences, Presenter tab: the connected Spotlight, its battery, and the pointing modes in order.">
+      </div>
+    </section>
+
+    <section class="install" aria-labelledby="install">
+      <h2 id="install">Install</h2>
+      <p>You need GNOME (Wayland) and a <strong>Logitech Spotlight</strong>, over its USB
+        receiver or Bluetooth. Download the package for your system from the
+        <a href="https://github.com/vrodionov/Pointeur/releases/latest">latest release</a>, then:</p>
+      <dl>
+        <dt>Fedora 45</dt>
+        <dd><code>sudo dnf install ./pointeur-*.fc45.x86_64.rpm</code></dd>
+        <dt>Ubuntu 26.04 LTS</dt>
+        <dd><code>sudo apt install ./pointeur_*~ubuntu26.04_amd64.deb</code></dd>
+        <dt>Debian testing</dt>
+        <dd><code>sudo apt install ./pointeur_*~debian_amd64.deb</code></dd>
+      </dl>
+      <p><strong>Log out and back in once.</strong> Then hold the top button of the remote.
+        Pointeur appears in your apps as <em>Pointeur</em> for its preferences. On Fedora,
+        turn on the <em>AppIndicator</em> extension (installed with Pointeur) in the
+        Extensions app to see its tray icon.</p>
+      <p>Building from source is a <code>make</code> away; see the
+        <a href="https://github.com/vrodionov/Pointeur#readme">README</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Valentin Rodionov · <a href="https://github.com/vrodionov/Pointeur/issues">Report an issue</a>
+      · <a href="https://github.com/vrodionov/Pointeur/blob/main/CHANGELOG.md">Changes</a></p>
+    <p class="small">Thanks to <a href="https://github.com/jahnf/Projecteur">Projecteur</a> for the
+      inspiration and its reverse engineering of presentation remotes, and to
+      <a href="https://github.com/pwr-Solaar/Solaar">Solaar</a> for documenting Logitech's HID++.
+      Logitech and Spotlight are trademarks of Logitech; Pointeur is not affiliated with Logitech.</p>
+  </footer>
+</body>
+</html>

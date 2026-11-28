@@ -1,0 +1,34 @@
+.\" SPDX-License-Identifier: Apache-2.0
+.TH POINTEURD 1 2026-11-27 Pointeur "User Commands"
+.SH NAME
+pointeurd \- Pointeur's presenter service
+.SH SYNOPSIS
+.B pointeurd
+.SH DESCRIPTION
+.B pointeurd
+reads a presentation remote (Logitech Spotlight) and drives Pointeur's on-screen
+pointer, which its GNOME Shell extension draws. It runs per user, in the graphical
+session, as the systemd user service
+.BR pointeurd.service ,
+started at login. It is not meant to be started by hand.
+.PP
+It owns the D-Bus name
+.B net.sevenportals.Pointeur
+on the session bus, reads its settings from the GSettings schema
+.BR net.sevenportals.Pointeur ,
+and shows a tray icon where a tray host runs.
+.SH ENVIRONMENT
+.TP
+.B RUST_LOG
+Log detail, e.g.
+.B pointeurd=debug
+(the log goes to the journal:
+.BR "journalctl \-\-user \-u pointeurd" ).
+.SH FILES
+.TP
+.I /usr/lib/udev/rules.d/70-pointeur.rules
+Gives the logged-in user access to supported remotes.
+.SH SEE ALSO
+.BR pointeur-prefs (1)
+.PP
+https://pointeur.sevenportals.net

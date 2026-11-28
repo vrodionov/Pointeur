@@ -1,0 +1,13 @@
+# Starts Pointeur's user service (pointeurd) at login, in graphical sessions. An XDG
+# autostart entry rather than a systemd preset: distributions don't let packages enable
+# services by default. pointeurd.service also starts on demand (D-Bus activation).
+# SPDX-License-Identifier: Apache-2.0
+[Desktop Entry]
+Type=Application
+Name=Pointeur
+Comment=Presenter service: reads the presentation remote
+Exec=systemctl --user start pointeurd.service
+Icon=net.sevenportals.Pointeur
+NoDisplay=true
+X-GNOME-Autostart-enabled=true
+OnlyShowIn=GNOME;

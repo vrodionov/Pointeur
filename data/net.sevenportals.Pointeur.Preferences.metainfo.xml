@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Pointeur's AppStream metadata (GNOME Software, app stores). Translated through
+     po/ like the rest; release notes follow CHANGELOG.md (tools/release.sh dates the
+     release). SPDX-License-Identifier: CC0-1.0 -->
+<component type="desktop-application">
+  <id>net.sevenportals.Pointeur.Preferences</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>Apache-2.0 AND MIT</project_license>
+
+  <name>Pointeur</name>
+  <summary>Spotlight, magnifier and laser for presentation remotes</summary>
+  <developer id="net.sevenportals">
+    <name translate="no">Valentin Rodionov</name>
+  </developer>
+
+  <description>
+    <p>
+      Pointeur turns a presentation remote into an on-screen pointer for GNOME: hold
+      the remote's top button, and the screen dims around a spotlight that follows your
+      hand. A double-click of the top button switches between four ways of pointing.
+    </p>
+    <ul>
+      <li>Spotlight: a bright circle, the rest of the screen dimmed</li>
+      <li>Magnifier: a live, sharpened lens over your slides</li>
+      <li>Laser: a red or green dot with a soft glow</li>
+      <li>Squarelight: a bright rectangle, or a region you draw and keep highlighted</li>
+    </ul>
+    <p>
+      A presentation timer vibrates the remote at the times you choose, signals the end,
+      and counts overtime. The pointer is drawn by GNOME Shell, so it also shows in
+      screen shares and recordings.
+    </p>
+    <p>
+      Supported: Logitech Spotlight, over its USB receiver or Bluetooth.
+    </p>
+  </description>
+
+  <launchable type="desktop-id">net.sevenportals.Pointeur.Preferences.desktop</launchable>
+  <url type="homepage">https://pointeur.sevenportals.net</url>
+  <url type="bugtracker">https://github.com/vrodionov/Pointeur/issues</url>
+  <url type="vcs-browser">https://github.com/vrodionov/Pointeur</url>
+
+  <screenshots>
+    <screenshot type="default">
+      <caption>The spotlight over a slide</caption>
+      <image>https://pointeur.sevenportals.net/screenshots/spotlight.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Pointing modes and their looks</caption>
+      <image>https://pointeur.sevenportals.net/screenshots/pointer.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The presentation timer</caption>
+      <image>https://pointeur.sevenportals.net/screenshots/timer.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The remote and its modes</caption>
+      <image>https://pointeur.sevenportals.net/screenshots/presenter.png</image>
+    </screenshot>
+  </screenshots>
+
+  <categories>
+    <category>Office</category>
+    <category>Presentation</category>
+  </categories>
+  <keywords>
+    <keyword>presenter</keyword>
+    <keyword>presentation</keyword>
+    <keyword>spotlight</keyword>
+    <keyword>laser pointer</keyword>
+    <keyword>remote</keyword>
+  </keywords>
+
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </supports>
+  <requires>
+    <display_length compare="ge">360</display_length>
+  </requires>
+  <provides>
+    <binary>pointeurd</binary>
+    <binary>pointeur-prefs</binary>
+    <!-- The supported remotes (as in data/udev/70-pointeur.rules): app stores can
+         suggest Pointeur when one is plugged in. -->
+    <modalias>usb:v046DpC53E*</modalias>
+    <modalias>hid:b0005g*v0000046Dp0000B503</modalias>
+  </provides>
+
+  <branding>
+    <color type="primary" scheme_preference="light">#a5c8f0</color>
+    <color type="primary" scheme_preference="dark">#1c4a7a</color>
+  </branding>
+  <content_rating type="oars-1.1"/>
+  <translation type="gettext">pointeur</translation>
+
+  <releases>
+    <release version="1.0.0" date="2026-11-27">
+      <description>
+        <p>The first release, for GNOME 50 and 51 with the Logitech Spotlight.</p>
+        <ul>
+          <li>Four pointing modes, switched with a double-click of the top button</li>
+          <li>The pointer shows exactly while the top button is held</li>
+          <li>Direct pointer motion, with a speed per mode</li>
+          <li>Squarelight regions drawn with the remote or the mouse</li>
+          <li>A presentation timer with vibration reminders, an end signal and overtime</li>
+          <li>English, Russian and French</li>
+        </ul>
+      </description>
+    </release>
+  </releases>
+</component>

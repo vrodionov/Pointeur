@@ -1,0 +1,6 @@
+# Lets the preferences app start pointeurd on demand (e.g. after "Quit Pointeur").
+# SPDX-License-Identifier: Apache-2.0
+[D-BUS Service]
+Name=net.sevenportals.Pointeur
+Exec=@BINDIR@/pointeurd
+SystemdService=pointeurd.service

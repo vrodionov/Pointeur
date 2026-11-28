@@ -1,0 +1,27 @@
+# Tests on every push and pull request; the packages build too, so a change that
+# breaks packaging shows before a release. SPDX-License-Identifier: Apache-2.0
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    container: registry.fedoraproject.org/fedora:45
+    steps:
+      - name: Dependencies
+        run: >
+          dnf -y -q install git cargo rust rustfmt clippy gtk4-devel libadwaita-devel
+          gettext make gjs desktop-file-utils appstream python3
+      - uses: actions/checkout@v4
+      - name: Format
+        run: cargo fmt --all --check
+      - name: Lint
+        run: cargo clippy --workspace --locked -- -D warnings
+      - name: Tests
+        run: make check PREFIX=/usr
+
+  packages:
+    uses: ./.github/workflows/packages.yml

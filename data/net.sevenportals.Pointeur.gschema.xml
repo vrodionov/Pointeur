@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Pointeur settings, shared by pointeurd, the GNOME Shell extension and the
+     preferences app. SPDX-License-Identifier: Apache-2.0 -->
+<schemalist>
+  <schema id="net.sevenportals.Pointeur" path="/net/sevenportals/Pointeur/">
+
+    <!-- Pointing modes (docs/ARCHITECTURE.md §7). Each mode has its own keys, named
+         <mode>-<setting>. -->
+
+    <key name="modes" type="a(sb)">
+      <default>[('spotlight', true), ('magnifier', true), ('laser', true), ('squarelight', false)]</default>
+      <summary>Pointing modes</summary>
+      <description>Every mode, in the order a double-click of the top button cycles through them, with whether it is on.</description>
+    </key>
+
+    <key name="mode" type="s">
+      <choices>
+        <choice value='spotlight'/>
+        <choice value='magnifier'/>
+        <choice value='laser'/>
+        <choice value='squarelight'/>
+      </choices>
+      <default>'spotlight'</default>
+      <summary>Current pointing mode</summary>
+      <description>One of the modes in “modes”. pointeurd changes it on a double-click.</description>
+    </key>
+
+    <key name="dimming-linked" type="b">
+      <default>false</default>
+      <summary>Same dimming in every mode</summary>
+      <description>Changing the dimming (amount and color) of one mode sets it for every mode that dims.</description>
+    </key>
+
+    <!-- Spotlight: a bright disc, the rest of the screen dimmed. -->
+
+    <key name="spotlight-size" type="i">
+      <range min="5" max="100"/>
+      <default>30</default>
+      <summary>Size</summary>
+      <description>Diameter, as a percentage of the screen height.</description>
+    </key>
+
+    <key name="spotlight-dimming" type="d">
+      <range min="0.0" max="1.0"/>
+      <default>0.6</default>
+      <summary>Dimming</summary>
+      <description>How strongly the screen around it is darkened, from 0 (not at all) to 1 (opaque).</description>
+    </key>
+
+    <key name="spotlight-dimming-color" type="s">
+      <default>'#000000'</default>
+      <summary>Dimming color</summary>
+      <description>As #rrggbb.</description>
+    </key>
+
+    <key name="spotlight-border" type="b">
+      <default>false</default>
+      <summary>Show a border</summary>
+    </key>
+
+    <key name="spotlight-border-color" type="s">
+      <default>'#73d216'</default>
+      <summary>Border color</summary>
+      <description>As #rrggbb.</description>
+    </key>
+
+    <key name="spotlight-border-width" type="i">
+      <range min="1" max="40"/>
+      <default>4</default>
+      <summary>Border width</summary>
+      <description>In logical pixels.</description>
+    </key>
+
+    <!-- Magnifier: a live, enlarged view of the windows in a disc. -->
+
+    <key name="magnifier-size" type="i">
+      <range min="5" max="100"/>
+      <default>30</default>
+      <summary>Size</summary>
+      <description>Diameter of the lens, as a percentage of the screen height.</description>
+    </key>
+
+    <key name="magnifier-dimming" type="d">
+      <range min="0.0" max="1.0"/>
+      <default>0.6</default>
+      <summary>Dimming</summary>
+      <description>How strongly the screen around it is darkened, from 0 (not at all) to 1 (opaque).</description>
+    </key>
+
+    <key name="magnifier-dimming-color" type="s">
+      <default>'#000000'</default>
+      <summary>Dimming color</summary>
+      <description>As #rrggbb.</description>
+    </key>
+
+    <key name="magnifier-border" type="b">
+      <default>true</default>
+      <summary>Show a border</summary>
+    </key>
+
+    <key name="magnifier-border-color" type="s">
+      <default>'#9a9996'</default>
+      <summary>Border color</summary>
+      <description>As #rrggbb.</description>
+    </key>
+
+    <key name="magnifier-border-width" type="i">
+      <range min="1" max="40"/>
+      <default>2</default>
+      <summary>Border width</summary>
+      <description>In logical pixels.</description>
+    </key>
+
+    <key name="magnifier-factor" type="d">
+      <range min="1.25" max="4.0"/>
+      <default>2.0</default>
+      <summary>Magnification</summary>
+      <description>E.g. 2.0 for twice the size.</description>
+    </key>
+
+    <key name="magnifier-sharpen" type="b">
+      <default>true</default>
+      <summary>Sharpen text and edges in the magnified view</summary>
+    </key>
+
+    <!-- Squarelight: a bright rectangle, the rest of the screen dimmed. -->
+
+    <key name="squarelight-selection" type="s">
+      <choices>
+        <choice value='fixed'/>
+        <choice value='drag'/>
+      </choices>
+      <default>'fixed'</default>
+      <summary>How the rectangle is chosen</summary>
+      <description>“fixed”: a rectangle of the set size follows the pointer while the button is held. “drag”: holding the button anchors one corner, moving sets the opposite one; on release the region stays highlighted until the next press, Next/Back or Esc.</description>
+    </key>
+
+    <key name="squarelight-size" type="i">
+      <range min="10" max="90"/>
+      <default>30</default>
+      <summary>Width</summary>
+      <description>Width of the rectangle, as a percentage of the screen width; the height follows from the aspect.</description>
+    </key>
+
+    <key name="squarelight-aspect" type="s">
+      <choices>
+        <choice value='1:1'/>
+        <choice value='4:3'/>
+        <choice value='16:9'/>
+        <choice value='4:1'/>
+      </choices>
+      <default>'16:9'</default>
+      <summary>Aspect ratio</summary>
+      <description>Width:height.</description>
+    </key>
+
+    <key name="squarelight-dimming" type="d">
+      <range min="0.0" max="1.0"/>
+      <default>0.6</default>
+      <summary>Dimming</summary>
+      <description>How strongly the screen around it is darkened, from 0 (not at all) to 1 (opaque).</description>
+    </key>
+
+    <key name="squarelight-dimming-color" type="s">
+      <default>'#000000'</default>
+      <summary>Dimming color</summary>
+      <description>As #rrggbb.</description>
+    </key>
+
+    <key name="squarelight-border" type="b">
+      <default>true</default>
+      <summary>Show a border</summary>
+    </key>
+
+    <key name="squarelight-border-color" type="s">
+      <default>'#ffffff'</default>
+      <summary>Border color</summary>
+      <description>As #rrggbb.</description>
+    </key>
+
+    <key name="squarelight-border-width" type="i">
+      <range min="1" max="40"/>
+      <default>2</default>
+      <summary>Border width</summary>
+      <description>In logical pixels.</description>
+    </key>
+
+    <!-- Laser: a small dot like a laser pointer's; no dimming, no border. -->
+
+    <key name="laser-size" type="i">
+      <range min="4" max="40"/>
+      <default>12</default>
+      <summary>Dot size</summary>
+      <description>Diameter of the dot, in logical pixels.</description>
+    </key>
+
+    <key name="laser-color" type="s">
+      <choices>
+        <choice value='red'/>
+        <choice value='green'/>
+      </choices>
+      <default>'red'</default>
+      <summary>Dot color</summary>
+    </key>
+
+    <key name="laser-glow" type="b">
+      <default>true</default>
+      <summary>Soft glow around the dot</summary>
+    </key>
+
+    <!-- Motion while pointing (docs/ARCHITECTURE.md §4). -->
+
+    <key name="pointer-motion" type="s">
+      <choices>
+        <choice value='pointeur'/>
+        <choice value='native'/>
+      </choices>
+      <default>'pointeur'</default>
+      <summary>What moves the cursor while pointing</summary>
+      <description>“pointeur”: Pointeur moves it, with an even response and a speed per mode (needs its GNOME Shell extension; falls back to native otherwise). “native”: the presenter moves it like a mouse, with GNOME's acceleration.</description>
+    </key>
+
+    <key name="speed-linked" type="b">
+      <default>true</default>
+      <summary>Same pointer speed in every mode</summary>
+      <description>Changing the pointer speed of one mode sets it for every mode.</description>
+    </key>
+
+    <key name="spotlight-speed" type="d">
+      <range min="0.25" max="3.0"/>
+      <default>1.0</default>
+      <summary>Pointer speed (spotlight)</summary>
+      <description>How fast the pointer follows the presenter in this mode, when Pointeur moves the cursor (pointer-motion): 1.0 is the standard speed.</description>
+    </key>
+
+    <key name="magnifier-speed" type="d">
+      <range min="0.25" max="3.0"/>
+      <default>1.0</default>
+      <summary>Pointer speed (magnifier)</summary>
+      <description>How fast the pointer follows the presenter in this mode, when Pointeur moves the cursor (pointer-motion): 1.0 is the standard speed.</description>
+    </key>
+
+    <key name="laser-speed" type="d">
+      <range min="0.25" max="3.0"/>
+      <default>1.0</default>
+      <summary>Pointer speed (laser)</summary>
+      <description>How fast the pointer follows the presenter in this mode, when Pointeur moves the cursor (pointer-motion): 1.0 is the standard speed.</description>
+    </key>
+
+    <key name="squarelight-speed" type="d">
+      <range min="0.25" max="3.0"/>
+      <default>1.0</default>
+      <summary>Pointer speed (squarelight)</summary>
+      <description>How fast the pointer follows the presenter in this mode, when Pointeur moves the cursor (pointer-motion): 1.0 is the standard speed.</description>
+    </key>
+
+    <key name="cancel-spot-shortcut" type="as">
+      <default><![CDATA[['Escape']]]></default>
+      <summary>Turn off a pointer that was switched on by hand</summary>
+      <description>Only active while such a spot is shown (from the tray or the preferences window), so the key works normally otherwise.</description>
+    </key>
+
+    <key name="hide-cursor" type="b">
+      <default>true</default>
+      <summary>Hide the cursor while pointing</summary>
+    </key>
+
+    <key name="timer-duration" type="i">
+      <range min="2" max="180"/>
+      <default>30</default>
+      <summary>Presentation duration</summary>
+      <description>In minutes. After it, the timer counts on as overtime (silently) until stopped.</description>
+    </key>
+
+    <key name="timer-reminders" type="a(us)">
+      <default>[(uint32 20, '1'), (25, '2'), (28, '3')]</default>
+      <summary>Vibration reminders</summary>
+      <description>(minutes from the start, pattern: '1', '2', '3' pulses or 'long'). Reminders at or after the duration are ignored.</description>
+    </key>
+
+    <key name="timer-end-signal" type="b">
+      <default>true</default>
+      <summary>Two long buzzes at the end</summary>
+      <description>When the presentation's duration is reached.</description>
+    </key>
+
+    <key name="timer-trigger" type="s">
+      <choices>
+        <choice value="either"/>
+        <choice value="pointer"/>
+        <choice value="next"/>
+      </choices>
+      <default>'either'</default>
+      <summary>What starts an armed timer</summary>
+      <description>The first press of the top button ('pointer'), of Next ('next'), or of either.</description>
+    </key>
+
+    <key name="timer-strength" type="i">
+      <range min="10" max="100"/>
+      <default>50</default>
+      <summary>Vibration strength</summary>
+      <description>In percent. Strong vibrations can be audible in a quiet room.</description>
+    </key>
+
+  </schema>
+</schemalist>

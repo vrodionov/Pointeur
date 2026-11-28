@@ -1,0 +1,21 @@
+# Pointeur presenter service, run per user with the graphical session.
+# SPDX-License-Identifier: Apache-2.0
+
+[Unit]
+Description=Pointeur presenter service
+Documentation=https://github.com/vrodionov/Pointeur
+# Start and stop together with the desktop session.
+PartOf=graphical-session.target
+After=graphical-session.target
+
+[Service]
+# Ready once it owns its bus name; the extension and tray wait for that name.
+Type=dbus
+BusName=net.sevenportals.Pointeur
+ExecStart=@BINDIR@/pointeurd
+Restart=on-failure
+RestartSec=2
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=graphical-session.target

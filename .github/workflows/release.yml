@@ -1,0 +1,40 @@
+# On a release tag (vX.Y.Z, made by tools/release.sh): builds the packages and
+# publishes them, with the source and vendor tarballs, as a GitHub release whose notes
+# are the version's section of CHANGELOG.md. SPDX-License-Identifier: Apache-2.0
+name: Release
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  packages:
+    uses: ./.github/workflows/packages.yml
+
+  release:
+    needs: packages
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: assets
+          merge-multiple: true
+      - name: Release notes
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          awk -v v="$version" '
+            $0 ~ "^## \\[" v "\\]" { on = 1; next }
+            on && /^## \[/ { exit }
+            on { print }' CHANGELOG.md > notes.md
+          test -s notes.md
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Binary packages and tarballs; Debian source pieces stay in the artifacts.
+          files=$(ls assets/*.rpm assets/*_amd64.deb assets/Pointeur-*.tar.* | grep -v dbgsym)
+          gh release create "$GITHUB_REF_NAME" --title "Pointeur ${GITHUB_REF_NAME#v}" \
+            --notes-file notes.md $files

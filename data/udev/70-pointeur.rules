@@ -1,0 +1,41 @@
+# Pointeur: give the logged-in user access to supported presenters, and nothing else.
+# SPDX-License-Identifier: Apache-2.0
+#
+# Rules:
+#  - Every line names an exact vendor:product pair. Never add a line without one:
+#    a rule that matches "all input devices" would let any user program read every
+#    keyboard. (Projecteur's generated rules have exactly that bug; see docs/ARCHITECTURE.md §15.)
+#  - TAG+="uaccess" grants access to whoever is logged in at the seat; it must be set
+#    before 73-seat-late.rules, hence the 70- prefix.
+#  - Input event nodes: pointing and slide keys. hidraw nodes: HID++ (details, battery,
+#    the double-click control). uinput (button remapping) is not granted yet.
+
+ACTION=="remove", GOTO="pointeur_end"
+SUBSYSTEM=="input", GOTO="pointeur_input"
+SUBSYSTEM=="hidraw", GOTO="pointeur_hidraw"
+GOTO="pointeur_end"
+
+LABEL="pointeur_input"
+KERNEL!="event*", GOTO="pointeur_end"
+# Matching on the input device's own IDs works the same for USB receivers and Bluetooth.
+# Logitech Spotlight: USB receiver, Bluetooth
+ATTRS{id/vendor}=="046d", ATTRS{id/product}=="c53e", TAG+="uaccess"
+ATTRS{id/vendor}=="046d", ATTRS{id/product}=="b503", TAG+="uaccess"
+# Logitech Spotlight 2: Bluetooth
+ATTRS{id/vendor}=="046d", ATTRS{id/product}=="b506", TAG+="uaccess"
+# Logitech Spotlight 2 via Logi Bolt receiver (046d:c548): DISABLED until verified.
+# Bolt is a general-purpose receiver: keyboards and mice pair with it too, so matching
+# the receiver's ID could expose a Bolt keyboard. Needs a match on the Spotlight 2's
+# own input device (check its IDs with a real device) instead of the receiver's.
+# The Spotlight's own receiver (c53e) above is dedicated to the Spotlight.
+GOTO="pointeur_end"
+
+LABEL="pointeur_hidraw"
+# USB: the receiver's USB IDs. Bluetooth: the HID device name (bus:vendor:product.N).
+# Logitech Spotlight: USB receiver, Bluetooth
+ATTRS{idVendor}=="046d", ATTRS{idProduct}=="c53e", TAG+="uaccess"
+KERNELS=="0005:046D:B503.*", TAG+="uaccess"
+# Logitech Spotlight 2: Bluetooth
+KERNELS=="0005:046D:B506.*", TAG+="uaccess"
+
+LABEL="pointeur_end"

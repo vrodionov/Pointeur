@@ -1,0 +1,23 @@
+[package]
+name = "pointeur-dbus"
+description = "Definitions shared by pointeurd and its clients: D-Bus interface, version, translations"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[features]
+default = ["proxy"]
+# The zbus client proxy. The GTK preferences app only needs the names and uses GIO.
+proxy = ["dep:zbus"]
+# Translations (gettext), for the programs with a user interface.
+i18n = ["dep:gettext-rs"]
+
+[dependencies]
+zbus = { workspace = true, optional = true }
+gettext-rs = { workspace = true, optional = true }
+
+[lints]
+workspace = true

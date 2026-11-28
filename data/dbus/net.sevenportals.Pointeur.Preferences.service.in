@@ -1,0 +1,6 @@
+# D-Bus activation for the preferences app (GApplication service mode), used by the
+# app grid (DBusActivatable=true) and by the tray's "Preferences…".
+# SPDX-License-Identifier: Apache-2.0
+[D-BUS Service]
+Name=net.sevenportals.Pointeur.Preferences
+Exec=@BINDIR@/pointeur-prefs --gapplication-service

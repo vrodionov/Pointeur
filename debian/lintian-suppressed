@@ -1,0 +1,6 @@
+# lintian tags reviewed and accepted (used by packaging/deb/build.sh)
+# Developer tools for the HID++ protocol, not shipped.
+package-does-not-install-examples
+# Built on both Ubuntu 26.04 LTS (debhelper 13) and Debian testing.
+package-uses-old-debhelper-compat-version
+# Snapshot builds add a changelog entry below the release version (dch -b).

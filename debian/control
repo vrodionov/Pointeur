@@ -1,0 +1,39 @@
+Source: pointeur
+Section: utils
+Maintainer: Valentin Rodionov <1922226+vrodionov@users.noreply.github.com>
+Build-Depends:
+ debhelper-compat (= 13),
+ cargo (>= 1.88),
+ rustc (>= 1.88),
+ pkgconf,
+ libgtk-4-dev (>= 4.10),
+ libadwaita-1-dev (>= 1.7),
+ gettext,
+ desktop-file-utils <!nocheck>,
+ appstream <!nocheck>,
+ gjs <!nocheck>,
+Standards-Version: 4.7.2
+Homepage: https://pointeur.sevenportals.net
+Vcs-Browser: https://github.com/vrodionov/Pointeur
+Vcs-Git: https://github.com/vrodionov/Pointeur.git
+
+Package: pointeur
+Architecture: linux-any
+Depends:
+ ${misc:Depends},
+ ${shlibs:Depends},
+ gnome-shell (>= 50),
+Recommends:
+ gnome-shell-extension-appindicator,
+Static-Built-Using: ${cargo:Static-Built-Using}
+Description: spotlight, magnifier and laser for presentation remotes
+ Pointeur turns a presentation remote (Logitech Spotlight, over its USB
+ receiver or Bluetooth) into an on-screen pointer for GNOME: hold the top
+ button and the screen dims around a spotlight that follows your hand. A
+ double-click switches between a spotlight, a magnifier, a laser dot and a
+ highlighted rectangle. A presentation timer vibrates the remote at the times
+ you choose.
+ .
+ The package contains a user service (pointeurd), a GNOME Shell extension
+ that draws the pointer, a preferences app, and udev rules that let the
+ logged-in user read supported remotes.

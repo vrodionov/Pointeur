@@ -1,0 +1,10 @@
+{
+  "uuid": "pointeur@sevenportals.net",
+  "name": "Pointeur",
+  "description": "Spotlight, magnifier, laser and squarelight for presentation remotes. Works together with the pointeurd service, which reads the remote.",
+  "shell-version": ["50", "51"],
+  "settings-schema": "net.sevenportals.Pointeur",
+  "gettext-domain": "pointeur",
+  "url": "https://github.com/vrodionov/Pointeur",
+  "version-name": "1.0.0"
+}

@@ -1,0 +1,8 @@
+#!/bin/sh
+# Lets the logged-in user read an already-connected remote, without re-plugging it.
+set -e
+if [ "$1" = configure ] && command -v udevadm >/dev/null; then
+    udevadm control --reload-rules >/dev/null 2>&1 || true
+    udevadm trigger --subsystem-match=hidraw --subsystem-match=input --action=change >/dev/null 2>&1 || true
+fi
+#DEBHELPER#

@@ -1,0 +1,47 @@
+#!/usr/bin/make -f
+# Builds with the crates from the orig-vendor component tarball (vendor/), offline,
+# through the top-level Makefile, like every other build of Pointeur.
+# SPDX-License-Identifier: Apache-2.0
+
+export DEB_BUILD_MAINT_OPTIONS = hardening=+all
+export CARGO_HOME = $(CURDIR)/debian/cargo-home
+# Debug info for the -dbgsym package (dh_strip moves it there).
+export CARGO_PROFILE_RELEASE_DEBUG = true
+include /usr/share/dpkg/pkg-info.mk
+
+# Shown in About and logged by pointeurd: 1.0.0, or for a snapshot
+# (1.0.0~0.3.git1a2b3c4) 1.0.0-0.3.git1a2b3c4, as in the RPM.
+POINTEUR_VERSION := $(subst ~,-,$(DEB_VERSION_UPSTREAM))
+MAKE_VARS := PREFIX=/usr UDEVRULESDIR=/usr/lib/udev/rules.d \
+	POINTEUR_VERSION=$(POINTEUR_VERSION) CARGOFLAGS="--release --locked --offline"
+
+%:
+	dh $@
+
+override_dh_auto_configure:
+	mkdir -p .cargo $(CARGO_HOME)
+	printf '[source.crates-io]\nreplace-with = "vendored"\n[source.vendored]\ndirectory = "vendor"\n[net]\noffline = true\n' \
+		> .cargo/config.toml
+
+override_dh_auto_build:
+	$(MAKE) build $(MAKE_VARS)
+
+override_dh_auto_test:
+ifeq (,$(filter nocheck,$(DEB_BUILD_OPTIONS)))
+	$(MAKE) check $(MAKE_VARS)
+endif
+
+override_dh_auto_install:
+	$(MAKE) install $(MAKE_VARS) DESTDIR=$(CURDIR)/debian/pointeur
+
+# pointeurd starts at login through its XDG autostart entry (as in the RPM); the
+# user unit is not enabled for everyone.
+override_dh_installsystemduser:
+	dh_installsystemduser --no-enable
+
+override_dh_auto_clean:
+	rm -rf .cargo build target $(CARGO_HOME)
+
+# The crates' Cargo.toml.orig files are checksummed by cargo: dh_clean must keep them.
+override_dh_clean:
+	dh_clean -XCargo.toml.orig

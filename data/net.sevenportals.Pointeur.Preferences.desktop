@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Pointeur
+GenericName=Presentation Pointer
+Comment=Set up the pointer and the timer for your presentation remote
+Exec=pointeur-prefs
+Icon=net.sevenportals.Pointeur
+Terminal=false
+StartupNotify=true
+DBusActivatable=true
+Categories=GTK;Office;Presentation;
+Keywords=presenter;presentation;spotlight;magnifier;laser;pointer;timer;remote;Logitech;

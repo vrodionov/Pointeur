@@ -1,0 +1,925 @@
+# Russian translations for pointeur package
+# Английские переводы для пакета pointeur.
+# Copyright (C) 2026 THE pointeur'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the pointeur package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: pointeur 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/vrodionov/Pointeur/issues\n"
+"POT-Creation-Date: 2026-11-27 16:14-0500\n"
+"PO-Revision-Date: 2026-11-27 15:53-0500\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: crates/pointeur-prefs/src/daemon.rs:54
+msgid "Pointeur isn't running."
+msgstr "Pointeur не запущен."
+
+#: crates/pointeur-prefs/src/daemon.rs:77
+#: crates/pointeur-prefs/src/window.rs:111
+msgid "Presenter"
+msgstr "Пульт"
+
+#: crates/pointeur-prefs/src/daemon.rs:81
+msgid "Connecting…"
+msgstr "Подключение…"
+
+#: crates/pointeur-prefs/src/daemon.rs:87
+msgid "Battery"
+msgstr "Батарея"
+
+#: crates/pointeur-prefs/src/daemon.rs:91
+msgid "Test on Screen"
+msgstr "Показать на экране"
+
+#: crates/pointeur-prefs/src/daemon.rs:92
+msgid "Press Esc to turn it off"
+msgstr "Esc — выключить"
+
+#: crates/pointeur-prefs/src/daemon.rs:99
+msgid "Details"
+msgstr "Подробности"
+
+#: crates/pointeur-prefs/src/daemon.rs:164
+msgid "Waiting for Pointeur…"
+msgstr "Ожидание Pointeur…"
+
+#: crates/pointeur-prefs/src/daemon.rs:210
+#, rust-format
+msgid "Can't reach Pointeur: {error}"
+msgstr "Не удаётся связаться с Pointeur: {error}"
+
+#: crates/pointeur-prefs/src/daemon.rs:241
+msgid "Pointeur Isn't Running"
+msgstr "Pointeur не запущен"
+
+#: crates/pointeur-prefs/src/daemon.rs:243
+msgid "Close and reopen this window to start it again"
+msgstr "Закройте и снова откройте это окно, чтобы запустить его"
+
+#: crates/pointeur-prefs/src/daemon.rs:264
+msgid "No Presenter Connected"
+msgstr "Пульт не подключён"
+
+#: crates/pointeur-prefs/src/daemon.rs:266
+msgid "Plug in the receiver or connect over Bluetooth"
+msgstr "Вставьте приёмник или подключитесь по Bluetooth"
+
+#: crates/pointeur-prefs/src/daemon.rs:272
+#, rust-format
+msgid "Connected via {connection}"
+msgstr "Подключён: {connection}"
+
+#: crates/pointeur-prefs/src/daemon.rs:275
+msgid "Connected"
+msgstr "Подключён"
+
+#: crates/pointeur-prefs/src/daemon.rs:333
+msgid "USB receiver"
+msgstr "USB-приёмник"
+
+#: crates/pointeur-prefs/src/daemon.rs:334
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+#: crates/pointeur-prefs/src/daemon.rs:335
+msgid "charging"
+msgstr "заряжается"
+
+#: crates/pointeur-prefs/src/daemon.rs:336
+msgid "almost full"
+msgstr "почти заряжена"
+
+#: crates/pointeur-prefs/src/daemon.rs:337
+msgid "full"
+msgstr "заряжена"
+
+#: crates/pointeur-prefs/src/daemon.rs:338
+msgid "error"
+msgstr "ошибка"
+
+#: crates/pointeur-prefs/src/daemon.rs:343
+#, rust-format
+msgid "{level} %"
+msgstr "{level} %"
+
+#: crates/pointeur-prefs/src/daemon.rs:346
+#, rust-format
+msgid "{level} % · {status}"
+msgstr "{level} % · {status}"
+
+#: crates/pointeur-prefs/src/main.rs:69
+msgid ""
+"<p>The first release, for GNOME with the Logitech Spotlight.</p><ul><li>Four "
+"pointing modes, switched with a double-click of the top button: Spotlight, "
+"Magnifier, Laser and Squarelight</li><li>The pointer shows exactly while the "
+"top button is held</li><li>Squarelight regions drawn with the presenter or "
+"the mouse</li><li>A presentation timer with vibration reminders, an end "
+"signal and overtime</li><li>Shown over full-screen slideshows, in screen "
+"shares and recordings</li></ul>"
+msgstr ""
+"<p>Первый выпуск, для GNOME и Logitech Spotlight.</p><ul><li>Четыре режима "
+"указки, переключаемые двойным нажатием верхней кнопки: прожектор, лупа, "
+"лазер и рамка</li><li>Указка видна ровно столько, сколько удерживается "
+"верхняя кнопка</li><li>Области рамки рисуются пультом или мышью</"
+"li><li>Таймер презентации с вибронапоминаниями, сигналом окончания и учётом "
+"времени сверх лимита</li><li>Отображается поверх полноэкранных слайдов, в "
+"демонстрации экрана и в записях</li></ul>"
+
+#: crates/pointeur-prefs/src/main.rs:88
+msgid ""
+"A pointer for presentation remotes on GNOME: spotlight, magnifier, laser and "
+"squarelight, with a presentation timer."
+msgstr ""
+"Указка для пультов презентаций в GNOME: прожектор, лупа, лазер и рамка, а "
+"также таймер презентации."
+
+#: crates/pointeur-prefs/src/main.rs:95
+msgid ""
+"Projecteur, by Jahn Fuchs and contributors, for the inspiration and its "
+"reverse engineering of presentation remotes"
+msgstr ""
+"Projecteur — Jahn Fuchs и участникам — за вдохновение и исследование "
+"устройства пультов для презентаций"
+
+#: crates/pointeur-prefs/src/main.rs:97
+msgid "Solaar, for documenting Logitech's HID++ protocol"
+msgstr "Solaar — за документацию протокола HID++ от Logitech"
+
+#: crates/pointeur-prefs/src/main.rs:99
+msgid "Thanks To"
+msgstr "Благодарности"
+
+#: crates/pointeur-prefs/src/main.rs:106
+msgid "Built With"
+msgstr "Создано с помощью"
+
+#: crates/pointeur-prefs/src/main.rs:108
+msgid "GTK and libadwaita"
+msgstr "GTK и libadwaita"
+
+#: crates/pointeur-prefs/src/modes.rs:18 crates/pointeurd/src/modes.rs:15
+msgid "Magnifier"
+msgstr "Лупа"
+
+#: crates/pointeur-prefs/src/modes.rs:19 crates/pointeurd/src/modes.rs:16
+msgid "Laser"
+msgstr "Лазер"
+
+#: crates/pointeur-prefs/src/modes.rs:20 crates/pointeurd/src/modes.rs:17
+msgid "Squarelight"
+msgstr "Рамка"
+
+#: crates/pointeur-prefs/src/modes.rs:21 crates/pointeurd/src/modes.rs:18
+msgid "Spotlight"
+msgstr "Прожектор"
+
+#: crates/pointeur-prefs/src/pointer.rs:28
+#: crates/pointeur-prefs/src/pointer.rs:35
+#: crates/pointeur-prefs/src/pointer.rs:363
+#: crates/pointeur-prefs/src/pointer.rs:441
+#: crates/pointeur-prefs/src/timer.rs:727
+msgid " %"
+msgstr " %"
+
+#: crates/pointeur-prefs/src/pointer.rs:59
+msgid "Use This Mode"
+msgstr "Использовать этот режим"
+
+#: crates/pointeur-prefs/src/pointer.rs:61
+msgid ""
+"Double-click the presenter's top button to switch between the modes in use"
+msgstr "Двойное нажатие верхней кнопки пульта переключает используемые режимы"
+
+#: crates/pointeur-prefs/src/pointer.rs:178
+#, rust-format
+msgid "Current mode: {mode}"
+msgstr "Текущий режим: {mode}"
+
+#: crates/pointeur-prefs/src/pointer.rs:227
+#: crates/pointeur-prefs/src/pointer.rs:245
+#: crates/pointeur-prefs/src/pointer.rs:282
+#: crates/pointeur-prefs/src/pointer.rs:330
+msgid "Appearance"
+msgstr "Внешний вид"
+
+#: crates/pointeur-prefs/src/pointer.rs:233
+#: crates/pointeur-prefs/src/pointer.rs:251
+msgid "Size"
+msgstr "Размер"
+
+#: crates/pointeur-prefs/src/pointer.rs:234
+#: crates/pointeur-prefs/src/pointer.rs:252
+msgid "Percentage of screen height"
+msgstr "Доля высоты экрана в процентах"
+
+#: crates/pointeur-prefs/src/pointer.rs:264
+msgid "Magnification"
+msgstr "Увеличение"
+
+#: crates/pointeur-prefs/src/pointer.rs:268
+msgid "Sharpen"
+msgstr "Резкость"
+
+#: crates/pointeur-prefs/src/pointer.rs:269
+msgid "Sharpen text and edges"
+msgstr "Повышать резкость текста и контуров"
+
+#: crates/pointeur-prefs/src/pointer.rs:292
+#: crates/pointeur-prefs/src/pointer.rs:517
+msgid " px"
+msgstr " пкс"
+
+#: crates/pointeur-prefs/src/pointer.rs:294
+msgid "Dot Size"
+msgstr "Размер точки"
+
+#: crates/pointeur-prefs/src/pointer.rs:297
+msgid "Green"
+msgstr "Зелёный"
+
+#: crates/pointeur-prefs/src/pointer.rs:297
+msgid "Red"
+msgstr "Красный"
+
+#: crates/pointeur-prefs/src/pointer.rs:299
+#: crates/pointeur-prefs/src/pointer.rs:502
+msgid "Color"
+msgstr "Цвет"
+
+#: crates/pointeur-prefs/src/pointer.rs:320
+msgid "Glow"
+msgstr "Свечение"
+
+#: crates/pointeur-prefs/src/pointer.rs:321
+msgid "A soft halo, like a real laser dot"
+msgstr "Мягкий ореол, как у настоящей лазерной точки"
+
+#: crates/pointeur-prefs/src/pointer.rs:333
+msgid "Drag to Select"
+msgstr "Рисуем рамку"
+
+#: crates/pointeur-prefs/src/pointer.rs:333
+msgid "Fixed Size"
+msgstr "Фиксированный размер"
+
+#: crates/pointeur-prefs/src/pointer.rs:335
+msgid "Selection"
+msgstr "Размер"
+
+#: crates/pointeur-prefs/src/pointer.rs:365
+#: crates/pointeur-prefs/src/pointer.rs:519
+msgid "Width"
+msgstr "Ширина"
+
+#: crates/pointeur-prefs/src/pointer.rs:366
+msgid "Percentage of screen width"
+msgstr "Доля ширины экрана в процентах"
+
+#: crates/pointeur-prefs/src/pointer.rs:370
+msgid "Square (1:1)"
+msgstr "Квадрат (1:1)"
+
+#: crates/pointeur-prefs/src/pointer.rs:371
+msgid "Landscape (4:3)"
+msgstr "Альбомная (4:3)"
+
+#: crates/pointeur-prefs/src/pointer.rs:372
+msgid "Wide (16:9)"
+msgstr "Широкая (16:9)"
+
+#: crates/pointeur-prefs/src/pointer.rs:373
+msgid "Strip (4:1)"
+msgstr "Полоса (4:1)"
+
+#: crates/pointeur-prefs/src/pointer.rs:376
+msgid "Aspect Ratio"
+msgstr "Соотношение сторон"
+
+#: crates/pointeur-prefs/src/pointer.rs:377
+msgid "Strip suits one table row or one equation"
+msgstr "Полоса подходит для строки таблицы или формулы"
+
+#: crates/pointeur-prefs/src/pointer.rs:405
+msgid "Follows the pointer while you hold the button"
+msgstr "Следует за указкой, пока нажата кнопка"
+
+#: crates/pointeur-prefs/src/pointer.rs:407
+msgid "Stays until the next press, Next/Back or Esc"
+msgstr "Остаётся до следующего нажатия или Esc"
+
+#: crates/pointeur-prefs/src/pointer.rs:425
+msgid "Motion"
+msgstr "Движение"
+
+#: crates/pointeur-prefs/src/pointer.rs:443
+msgid "Pointer Speed"
+msgstr "Скорость указки"
+
+#: crates/pointeur-prefs/src/pointer.rs:444
+msgid "How fast the pointer follows the presenter"
+msgstr "Насколько быстро указка следует за пультом"
+
+#: crates/pointeur-prefs/src/pointer.rs:456
+msgid "Same Pointer Speed in Every Mode"
+msgstr "Одинаковая скорость во всех режимах"
+
+#: crates/pointeur-prefs/src/pointer.rs:468
+msgid "Dimming"
+msgstr "Затемнение"
+
+#: crates/pointeur-prefs/src/pointer.rs:469
+msgid "Darkens the surrounding area"
+msgstr "Интенсивность затемнения"
+
+#: crates/pointeur-prefs/src/pointer.rs:474
+msgid "Dimming Color"
+msgstr "Цвет затемнения"
+
+#: crates/pointeur-prefs/src/pointer.rs:477
+msgid "Same Dimming in Every Mode"
+msgstr "Одинаковое затемнение во всех режимах"
+
+#: crates/pointeur-prefs/src/pointer.rs:494
+msgid "Border"
+msgstr "Обводка"
+
+#: crates/pointeur-prefs/src/presenter.rs:25
+#: crates/pointeur-prefs/src/window.rs:102
+msgid "Device Details"
+msgstr "Сведения об устройстве"
+
+#: crates/pointeur-prefs/src/presenter.rs:42
+msgid "Behavior"
+msgstr "Поведение"
+
+#: crates/pointeur-prefs/src/presenter.rs:45
+msgid "Hide Cursor While Pointing"
+msgstr "Скрывать курсор во время указания"
+
+#: crates/pointeur-prefs/src/presenter.rs:47
+msgid ""
+"It stays visible when the pointer is switched on by hand. The laser always "
+"hides it."
+msgstr ""
+"Курсор остаётся видимым, если указка включена вручную. Лазер скрывает его "
+"всегда."
+
+#: crates/pointeur-prefs/src/presenter.rs:53
+msgid "Direct Pointer Motion"
+msgstr "Прямое движение указки"
+
+#: crates/pointeur-prefs/src/presenter.rs:55
+msgid ""
+"Follows the presenter's motion directly, without acceleration. Best for the "
+"laser and Bluetooth."
+msgstr ""
+"Указка следует за движением пульта напрямую, без ускорения. Лучше всего для "
+"лазера и Bluetooth."
+
+#: crates/pointeur-prefs/src/presenter.rs:75
+msgid "Pointing Modes"
+msgstr "Режимы указки"
+
+#: crates/pointeur-prefs/src/presenter.rs:77
+msgid ""
+"Double-click the presenter's top button to switch between the modes that are "
+"on, in this order."
+msgstr ""
+"Двойное нажатие верхней кнопки пульта переключает включённые режимы в этом "
+"порядке."
+
+#: crates/pointeur-prefs/src/presenter.rs:136
+msgid "Move Up"
+msgstr "Переместить выше"
+
+#: crates/pointeur-prefs/src/presenter.rs:137
+msgid "Move Down"
+msgstr "Переместить ниже"
+
+#: crates/pointeur-prefs/src/stepper.rs:145
+#, rust-format
+msgid "Decrease {setting}"
+msgstr "Уменьшить: {setting}"
+
+#: crates/pointeur-prefs/src/stepper.rs:149
+#, rust-format
+msgid "Increase {setting}"
+msgstr "Увеличить: {setting}"
+
+#: crates/pointeur-prefs/src/timer.rs:27
+msgid "1 pulse"
+msgstr "1 импульс"
+
+#: crates/pointeur-prefs/src/timer.rs:28
+msgid "2 pulses"
+msgstr "2 импульса"
+
+#: crates/pointeur-prefs/src/timer.rs:29
+msgid "3 pulses"
+msgstr "3 импульса"
+
+#: crates/pointeur-prefs/src/timer.rs:30
+msgid "Long buzz"
+msgstr "Долгая вибрация"
+
+#: crates/pointeur-prefs/src/timer.rs:33
+msgid "Top Button or Next"
+msgstr "Верхняя кнопка или «Вперёд»"
+
+#: crates/pointeur-prefs/src/timer.rs:34
+msgid "Top Button"
+msgstr "Верхняя кнопка"
+
+#: crates/pointeur-prefs/src/timer.rs:35
+msgid "Next"
+msgstr "«Вперёд»"
+
+#. Translators: a time in minutes, e.g. "20 min".
+#: crates/pointeur-prefs/src/timer.rs:104
+#, rust-format
+msgid "{minutes} min"
+msgstr "{minutes} мин"
+
+#: crates/pointeur-prefs/src/timer.rs:163
+msgid "Pointeur isn't running"
+msgstr "Pointeur не запущен"
+
+#: crates/pointeur-prefs/src/timer.rs:164
+#: crates/pointeur-prefs/src/timer.rs:171
+msgid "Arm Timer"
+msgstr "Взвести таймер"
+
+#: crates/pointeur-prefs/src/timer.rs:170
+msgid "Ready for presentation"
+msgstr "Готов к презентации"
+
+#: crates/pointeur-prefs/src/timer.rs:177
+msgid "Armed: starts at your first press"
+msgstr "Взведён: запустится при первом нажатии"
+
+#: crates/pointeur-prefs/src/timer.rs:178
+msgid "Cancel"
+msgstr "Отменить"
+
+#. Translators: time left, e.g. "7:26 left".
+#: crates/pointeur-prefs/src/timer.rs:186
+#, rust-format
+msgid "{time} left"
+msgstr "осталось {time}"
+
+#: crates/pointeur-prefs/src/timer.rs:189
+#: crates/pointeur-prefs/src/timer.rs:196
+msgid "Stop"
+msgstr "Остановить"
+
+#: crates/pointeur-prefs/src/timer.rs:195
+msgid "Overtime"
+msgstr "Сверх времени"
+
+#: crates/pointeur-prefs/src/timer.rs:218
+msgid "Closes this window. The timer starts at your first press."
+msgstr "Окно закроется. Таймер запустится при первом нажатии."
+
+#: crates/pointeur-prefs/src/timer.rs:298
+msgid "Couldn't Change the Timer"
+msgstr "Не удалось изменить таймер"
+
+#: crates/pointeur-prefs/src/timer.rs:428
+msgid "Presentation"
+msgstr "Презентация"
+
+#: crates/pointeur-prefs/src/timer.rs:449
+msgid " min"
+msgstr " мин"
+
+#: crates/pointeur-prefs/src/timer.rs:451
+msgid "Duration"
+msgstr "Длительность"
+
+#: crates/pointeur-prefs/src/timer.rs:452
+msgid "After it, the timer counts overtime, silently"
+msgstr "Таймер продолжает отсчитывать время после лимита"
+
+#: crates/pointeur-prefs/src/timer.rs:455
+msgid "End Signal"
+msgstr "Сигнал окончания"
+
+#: crates/pointeur-prefs/src/timer.rs:456
+msgid "Two long buzzes when the time is up"
+msgstr "Две долгие вибрации, когда время вышло"
+
+#: crates/pointeur-prefs/src/timer.rs:478
+msgid "Add"
+msgstr "Добавить"
+
+#: crates/pointeur-prefs/src/timer.rs:485
+msgid "Vibration Reminders"
+msgstr "Вибронапоминания"
+
+#: crates/pointeur-prefs/src/timer.rs:486
+msgid "Counted from your first press"
+msgstr "Отсчёт от первого нажатия"
+
+#: crates/pointeur-prefs/src/timer.rs:490
+msgid "No reminders"
+msgstr "Нет напоминаний"
+
+#: crates/pointeur-prefs/src/timer.rs:602
+msgid "Earlier"
+msgstr "Раньше"
+
+#: crates/pointeur-prefs/src/timer.rs:603
+msgid "Later"
+msgstr "Позже"
+
+#: crates/pointeur-prefs/src/timer.rs:610
+msgid "Remove"
+msgstr "Удалить"
+
+#: crates/pointeur-prefs/src/timer.rs:686
+msgid "Try this vibration (wake the presenter first: press any button)"
+msgstr "Проверить вибрацию (сначала разбудите пульт: нажмите любую кнопку)"
+
+#: crates/pointeur-prefs/src/timer.rs:691
+msgid "Couldn't Vibrate"
+msgstr "Не удалось включить вибрацию"
+
+#: crates/pointeur-prefs/src/timer.rs:716
+msgid "Options"
+msgstr "Параметры"
+
+#: crates/pointeur-prefs/src/timer.rs:729
+msgid "Vibration Strength"
+msgstr "Сила вибрации"
+
+#: crates/pointeur-prefs/src/timer.rs:730
+msgid "Strong vibrations can be heard in a quiet room"
+msgstr "Сильную вибрацию слышно в тихом зале"
+
+#: crates/pointeur-prefs/src/timer.rs:739
+msgid "Start Timer On"
+msgstr "Запуск таймера"
+
+#: crates/pointeur-prefs/src/timer.rs:768
+msgid "OK"
+msgstr "ОК"
+
+#: crates/pointeur-prefs/src/window.rs:32
+msgid "_Reset to Defaults"
+msgstr "_Сбросить настройки"
+
+#: crates/pointeur-prefs/src/window.rs:33
+msgid "_About Pointeur"
+msgstr "_О программе Pointeur"
+
+#: crates/pointeur-prefs/src/window.rs:39
+msgid "Main Menu"
+msgstr "Главное меню"
+
+#: crates/pointeur-prefs/src/window.rs:56
+msgid "Pointeur Isn't Installed Completely"
+msgstr "Pointeur установлен не полностью"
+
+#: crates/pointeur-prefs/src/window.rs:58
+#, rust-format
+msgid "The settings schema {schema} is missing. Reinstall Pointeur."
+msgstr "Отсутствует схема настроек {schema}. Переустановите Pointeur."
+
+#: crates/pointeur-prefs/src/window.rs:89
+msgid "Pointer"
+msgstr "Указка"
+
+#: crates/pointeur-prefs/src/window.rs:94
+msgid "Timer"
+msgstr "Таймер"
+
+#: crates/pointeurd/src/gnome.rs:146
+msgid "Pointeur can't show the pointer"
+msgstr "Pointeur не может показать указку"
+
+#: crates/pointeurd/src/gnome.rs:147
+msgid "GNOME extensions are turned off. Turn them on in the Extensions app."
+msgstr "Расширения GNOME выключены. Включите их в приложении «Расширения»."
+
+#: crates/pointeurd/src/gnome.rs:153
+msgid "Finish setting up Pointeur"
+msgstr "Завершите настройку Pointeur"
+
+#: crates/pointeurd/src/gnome.rs:154
+msgid "Log out and back in once to activate the pointer."
+msgstr "Выйдите из сеанса и войдите снова, чтобы включить указку."
+
+#: crates/pointeurd/src/gnome.rs:161
+msgid "Finish updating Pointeur"
+msgstr "Завершите обновление Pointeur"
+
+#: crates/pointeurd/src/gnome.rs:162
+msgid "Log out and back in once to finish the update."
+msgstr "Выйдите из сеанса и войдите снова, чтобы завершить обновление."
+
+#: crates/pointeurd/src/gnome.rs:175
+msgid "Pointeur's pointer is turned off"
+msgstr "Указка Pointeur выключена"
+
+#: crates/pointeurd/src/gnome.rs:177
+msgid ""
+"Its GNOME Shell extension is disabled. Turn on “Pointeur” in the Extensions "
+"app to see the pointer."
+msgstr ""
+"Его расширение GNOME Shell отключено. Включите «Pointeur» в приложении "
+"«Расширения», чтобы видеть указку."
+
+#: crates/pointeurd/src/gnome.rs:186
+msgid "Pointeur's pointer failed to load"
+msgstr "Не удалось загрузить указку Pointeur"
+
+#: crates/pointeurd/src/gnome.rs:188
+msgid "Its GNOME Shell extension reported an error."
+msgstr "Его расширение GNOME Shell сообщило об ошибке."
+
+#: crates/pointeurd/src/gnome.rs:191
+#, rust-format
+msgid "Its GNOME Shell extension reported: {error}"
+msgstr "Его расширение GNOME Shell сообщило: {error}"
+
+#: crates/pointeurd/src/gnome.rs:198
+msgid "Pointeur needs an update"
+msgstr "Pointeur нужно обновить"
+
+#: crates/pointeurd/src/gnome.rs:200
+#, rust-format
+msgid "This version doesn't support GNOME Shell {version}."
+msgstr "Эта версия не поддерживает GNOME Shell {version}."
+
+#: crates/pointeurd/src/gnome.rs:372
+msgid "Pointeur couldn't turn on its pointer"
+msgstr "Pointeur не удалось включить указку"
+
+#: crates/pointeurd/src/gnome.rs:373
+msgid "Turn on “Pointeur” in the Extensions app."
+msgstr "Включите «Pointeur» в приложении «Расширения»."
+
+#: crates/pointeurd/src/main.rs:250
+#, rust-format
+msgid "Pointeur can't read your {presenter}"
+msgstr "Pointeur не может прочитать данные пульта {presenter}"
+
+#: crates/pointeurd/src/main.rs:254
+#, rust-format
+msgid ""
+"No permission to read {device}. Reinstall Pointeur (or install its udev "
+"rule, 70-pointeur.rules), then reconnect the presenter."
+msgstr ""
+"Нет прав на чтение {device}. Переустановите Pointeur (или установите его "
+"правило udev, 70-pointeur.rules), затем переподключите пульт."
+
+#: crates/pointeurd/src/main.rs:335
+msgid "Presenter battery low"
+msgstr "Батарея пульта разряжается"
+
+#: crates/pointeurd/src/main.rs:337
+#, rust-format
+msgid "{presenter} is at {level} %."
+msgstr "{presenter}: заряд {level} %."
+
+#: crates/pointeurd/src/timer.rs:229
+msgid "no reminders"
+msgstr "без напоминаний"
+
+#: crates/pointeurd/src/timer.rs:232
+#, rust-format
+msgid "{n} reminder"
+msgid_plural "{n} reminders"
+msgstr[0] "{n} напоминание"
+msgstr[1] "{n} напоминания"
+msgstr[2] "{n} напоминаний"
+
+#. Translators: the timer's plan, e.g. "30 min, 3 reminders".
+#: crates/pointeurd/src/timer.rs:238
+#, rust-format
+msgid "{minutes} min, {reminders}"
+msgstr "{minutes} мин, {reminders}"
+
+#: crates/pointeurd/src/timer.rs:259
+#, rust-format
+msgid "Overtime +{time}"
+msgstr "Сверх времени +{time}"
+
+#. Translators: the running timer, e.g. "12:34 elapsed · 17:26 left".
+#: crates/pointeurd/src/timer.rs:268
+#, rust-format
+msgid "{elapsed} elapsed · {left} left"
+msgstr "прошло {elapsed} · осталось {left}"
+
+#: crates/pointeurd/src/tray.rs:89
+msgid "No presenter connected"
+msgstr "Пульт не подключён"
+
+#: crates/pointeurd/src/tray.rs:97
+#, rust-format
+msgid "{presenter} · {level} %"
+msgstr "{presenter} · {level} %"
+
+#: crates/pointeurd/src/tray.rs:205
+msgid "Select Region"
+msgstr "Выделить область"
+
+#: crates/pointeurd/src/tray.rs:208
+#, rust-format
+msgid "Show {mode} Now"
+msgstr "Показать сейчас: {mode}"
+
+#: crates/pointeurd/src/tray.rs:235
+#, rust-format
+msgid "Arm Timer ({summary})"
+msgstr "Взвести таймер ({summary})"
+
+#: crates/pointeurd/src/tray.rs:240
+msgid "Timer: starts at your first press"
+msgstr "Таймер: запустится при первом нажатии"
+
+#: crates/pointeurd/src/tray.rs:241
+msgid "Cancel Timer"
+msgstr "Отменить таймер"
+
+#: crates/pointeurd/src/tray.rs:244 crates/pointeurd/src/tray.rs:253
+#, rust-format
+msgid "Timer: {status}"
+msgstr "Таймер: {status}"
+
+#: crates/pointeurd/src/tray.rs:246
+msgid "Restart at Next Press"
+msgstr "Перезапустить при следующем нажатии"
+
+#: crates/pointeurd/src/tray.rs:250 crates/pointeurd/src/tray.rs:254
+msgid "Stop Timer"
+msgstr "Остановить таймер"
+
+#: crates/pointeurd/src/tray.rs:263
+msgid "Preferences…"
+msgstr "Параметры…"
+
+#: crates/pointeurd/src/tray.rs:270
+msgid "Quit Pointeur"
+msgstr "Завершить Pointeur"
+
+#: data/net.sevenportals.Pointeur.Preferences.desktop:3
+msgid "Pointeur"
+msgstr "Pointeur"
+
+#: data/net.sevenportals.Pointeur.Preferences.desktop:4
+msgid "Presentation Pointer"
+msgstr "Указка для презентаций"
+
+#: data/net.sevenportals.Pointeur.Preferences.desktop:5
+msgid "Set up the pointer and the timer for your presentation remote"
+msgstr "Настройка указки и таймера для пульта презентаций"
+
+#: data/net.sevenportals.Pointeur.Preferences.desktop:12
+msgid "presenter;presentation;spotlight;magnifier;laser;pointer;timer;remote;Logitech;"
+msgstr "пульт;презентация;указка;прожектор;лупа;лазер;таймер;presenter;presentation;spotlight;pointer;Logitech;"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:11
+msgid "Spotlight, magnifier and laser for presentation remotes"
+msgstr "Прожектор, лупа и лазер для пультов презентаций"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:17
+msgid ""
+"Pointeur turns a presentation remote into an on-screen pointer for GNOME: "
+"hold the remote's top button, and the screen dims around a spotlight that "
+"follows your hand. A double-click of the top button switches between four "
+"ways of pointing."
+msgstr "Pointeur превращает пульт для презентаций в экранную указку для GNOME: удерживайте верхнюю кнопку пульта, и экран затемнится вокруг светового пятна, которое следует за рукой. Двойное нажатие верхней кнопки переключает четыре способа указания."
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:23
+msgid "Spotlight: a bright circle, the rest of the screen dimmed"
+msgstr "Прожектор: светлый круг, остальной экран затемнён"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:24
+msgid "Magnifier: a live, sharpened lens over your slides"
+msgstr "Лупа: живая увеличительная линза с повышенной резкостью поверх слайдов"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:25
+msgid "Laser: a red or green dot with a soft glow"
+msgstr "Лазер: красная или зелёная точка с мягким свечением"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:26
+msgid ""
+"Squarelight: a bright rectangle, or a region you draw and keep highlighted"
+msgstr "Рамка: светлый прямоугольник или нарисованная вами область, которая остаётся подсвеченной"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:28
+msgid ""
+"A presentation timer vibrates the remote at the times you choose, signals "
+"the end, and counts overtime. The pointer is drawn by GNOME Shell, so it "
+"also shows in screen shares and recordings."
+msgstr "Таймер презентации вибрирует пультом в выбранное время, сигнализирует об окончании и считает время сверх лимита. Указку рисует GNOME Shell, поэтому она видна и в демонстрации экрана, и в записях."
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:33
+msgid "Supported: Logitech Spotlight, over its USB receiver or Bluetooth."
+msgstr "Поддерживается: Logitech Spotlight, через USB-приёмник или Bluetooth."
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:45
+msgid "The spotlight over a slide"
+msgstr "Прожектор поверх слайда"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:49
+msgid "Pointing modes and their looks"
+msgstr "Режимы указки и их внешний вид"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:53
+msgid "The presentation timer"
+msgstr "Таймер презентации"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:57
+msgid "The remote and its modes"
+msgstr "Пульт и его режимы"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:67
+msgid "presenter"
+msgstr "пульт для презентаций"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:68
+msgid "presentation"
+msgstr "презентация"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:69
+msgid "spotlight"
+msgstr "прожектор"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:70
+msgid "laser pointer"
+msgstr "лазерная указка"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:71
+msgid "remote"
+msgstr "пульт"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:96
+msgid "The first release, for GNOME 50 and 51 with the Logitech Spotlight."
+msgstr "Первый выпуск, для GNOME 50 и 51 и Logitech Spotlight."
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:98
+msgid "Four pointing modes, switched with a double-click of the top button"
+msgstr "Четыре режима указки, переключаемые двойным нажатием верхней кнопки"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:99
+msgid "The pointer shows exactly while the top button is held"
+msgstr "Указка видна ровно столько, сколько удерживается верхняя кнопка"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:100
+msgid "Direct pointer motion, with a speed per mode"
+msgstr "Прямое движение указки со своей скоростью для каждого режима"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:101
+msgid "Squarelight regions drawn with the remote or the mouse"
+msgstr "Области рамки рисуются пультом или мышью"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:102
+msgid ""
+"A presentation timer with vibration reminders, an end signal and overtime"
+msgstr "Таймер презентации с вибронапоминаниями, сигналом окончания и учётом времени сверх лимита"
+
+#: data/net.sevenportals.Pointeur.Preferences.metainfo.xml:103
+msgid "English, Russian and French"
+msgstr "Английский, русский и французский"
+
+#. Translators: {key} is the key's name, e.g. Esc.
+#: extension/extension.js:142
+msgid "Press {key} to turn off the pointer"
+msgstr "Нажмите {key}, чтобы выключить указку"
+
+#~ msgid ""
+#~ "Pointeur is its own program, written in Rust for GNOME. Some of its "
+#~ "knowledge of presenter hardware (device IDs, HID++ message formats and "
+#~ "the timing of the pointer) is derived from the reverse engineering in <a "
+#~ "href=\"https://github.com/jahnf/Projecteur\">Projecteur</a>, used under "
+#~ "the <a href=\"https://opensource.org/license/mit\">MIT License</a>; the "
+#~ "files concerned carry its notice. No code is taken from Solaar."
+#~ msgstr ""
+#~ "Pointeur — самостоятельная программа, написанная на Rust для GNOME. Часть "
+#~ "сведений об оборудовании пультов (идентификаторы устройств, форматы "
+#~ "сообщений HID++ и тайминги указки) получена из исследования устройства в "
+#~ "<a href=\"https://github.com/jahnf/Projecteur\">Projecteur</a> и "
+#~ "используется по <a href=\"https://opensource.org/license/mit\">лицензии "
+#~ "MIT</a>; соответствующие файлы содержат её уведомление. Код Solaar не "
+#~ "используется."
+
+#~ msgid ""
+#~ "Pointeur moves the cursor while you point: no sluggish start, and a speed "
+#~ "per mode"
+#~ msgstr ""
+#~ "Pointeur сам двигает курсор, пока вы указываете: без вязкого старта и со "
+#~ "своей скоростью для каждого режима"
+
+#~ msgid "The first press that starts the timer"
+#~ msgstr "Первое нажатие, которое запускает таймер"

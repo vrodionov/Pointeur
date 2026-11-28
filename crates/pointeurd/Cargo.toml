@@ -1,0 +1,28 @@
+[package]
+name = "pointeurd"
+description = "Pointeur background service: reads the presenter and publishes the spotlight state on D-Bus"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+futures-util.workspace = true
+gio.workspace = true
+glib.workspace = true
+ksni.workspace = true
+pointeur-dbus = { workspace = true, features = ["proxy", "i18n"] }
+pointeur-device.workspace = true
+tokio = { workspace = true, features = ["rt-multi-thread", "signal"] }
+tracing.workspace = true
+tracing-subscriber.workspace = true
+zbus.workspace = true
+
+[dev-dependencies]
+# Private peer-to-peer connections, so tests don't need a bus daemon.
+zbus = { workspace = true, features = ["p2p"] }
+
+[lints]
+workspace = true

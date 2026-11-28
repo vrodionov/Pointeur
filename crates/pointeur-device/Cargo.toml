@@ -1,0 +1,24 @@
+[package]
+name = "pointeur-device"
+description = "Presenter discovery, input reading and spotlight on/off logic for Pointeur"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+evdev.workspace = true
+futures-util.workspace = true
+inotify.workspace = true
+libc.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["rt-multi-thread", "signal"] }
+tracing-subscriber.workspace = true
+
+[lints]
+workspace = true
