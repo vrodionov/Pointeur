@@ -7,7 +7,7 @@ a release.
 
 ## [Unreleased]
 
-## [1.0.0]
+## [1.0.0] - 2026-11-27
 
 The first release, for GNOME 50 and 51 (Fedora 45, Ubuntu 26.04 LTS, Debian testing),
 with the Logitech Spotlight.

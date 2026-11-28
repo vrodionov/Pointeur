@@ -124,3 +124,6 @@ udevadm trigger --subsystem-match=hidraw --subsystem-match=input --action=change
 
 # tools/release.sh adds a %%changelog entry for each release.
 %changelog
+* Fri Nov 27 2026 Valentin Rodionov <1922226+vrodionov@users.noreply.github.com> - 1.0.0-1
+- Release 1.0.0; see CHANGELOG.md.
+
